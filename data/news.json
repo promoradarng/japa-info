@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "stories": [
+  {
+   "id": "uk-study-refusals-11yr-high-nov26",
+   "date": "2026-11-26",
+   "country": "UK",
+   "topic": "Visa denial",
+   "kicker": "Refusal don double",
+   "headline": "UK study visa refusal rate hits highest level since 2015",
+   "summary": "Home Office figures released on 26 November show 6.4% of sponsored study visa applications were refused in the year to September 2026, about double the 3.1% a year earlier and the highest rate in more than a decade. Leaving out China, the refusal rate rises to 8.2%. Withdrawn applications also jumped: about 3,700 were pulled before a decision between July and September, up from under 800 in the same months of 2025.",
+   "tip": "Before you apply, make sure you can explain clearly why you chose your course and university and how you will fund it, since weak answers on these are a common refusal reason.",
+   "source": "The PIE News",
+   "url": "https://thepienews.com/uk-study-visa-refusals-hit-highest-rate-in-over-a-decade-as-withdrawals-soar"
+  },
   {
    "id": "ca-ee-stem-draw-nov26",
    "date": "2026-11-26",
@@ -472,18 +484,6 @@
    "tip": "Book your slot on the High Commission portal now and bring your application form, payment slip, appointment printout, return envelope and old passport.",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/10/27/nigeria-immigration-service-extends-uk-passport-intervention-exercise-to-november-27/"
-  },
-  {
-   "id": "uk-offers-withdrawn-oct26",
-   "date": "2026-10-28",
-   "country": "UK",
-   "topic": "Students",
-   "kicker": "Offer Wahala",
-   "headline": "More Nigerian UK study applications withdrawn as universities fear refusals",
-   "summary": "A report citing a Financial Times analysis of Home Office data says 22.7% of Nigerian student visa applications were withdrawn in the first half of 2026, up from 4.5% a year earlier. The report links the jump to universities pulling offers early, because they must now keep visa refusals under 5% or risk losing their licence. The figures are secondhand, so treat them as a trend, not an official count.",
-   "tip": "Hold your CAS and visa application until you have clear funds proof and strong study ties, and confirm your offer is still live before paying deposits.",
-   "source": "EduTimes Africa",
-   "url": "https://edutimesafrica.com/uk-universities-withdraw-offers-to-nigerian-students/"
   }
  ]
 }
