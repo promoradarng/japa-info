@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "stories": [
+  {
+   "id": "ca-restoration-fees-dec26",
+   "date": "2026-11-28",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "Fee don climb",
+   "headline": "Canada raises status restoration fees from 1 December",
+   "summary": "IRCC's fee table shows several inadmissibility and restoration fees rising on 1 December 2026. Restoring lost student status with a new study permit goes from CAD 396.25 to CAD 400.50, and restoring worker status with a work permit goes from CAD 401.25 to CAD 405.50. Restoring visitor status rises to CAD 250.50, and the International Experience Canada fee rises to CAD 187.75.",
+   "tip": "If your Canadian permit has expired or is about to, check whether you're within the 90-day restoration window and apply on time, using the new fee from 1 December.",
+   "source": "IRCC",
+   "url": "https://www.ircc.canada.ca/english/information/fees/fee-changes.asp"
+  },
   {
    "id": "uk-study-refusals-11yr-high-nov26",
    "date": "2026-11-26",
@@ -472,18 +484,6 @@
    "tip": "If you finish your course soon, apply for the Graduate visa before 31 December 2026 to lock in two years, and ask your university about its compliance status before you pay a deposit.",
    "source": "Times Higher Education",
    "url": "https://www.timeshighereducation.com/node/745763"
-  },
-  {
-   "id": "ng-passport-uk-nov26",
-   "date": "2026-10-27",
-   "country": "NG",
-   "topic": "Timing",
-   "kicker": "Passport Extension",
-   "headline": "Nigeria extends UK passport clinics to 27 November",
-   "summary": "The Nigeria Immigration Service has pushed its special passport exercise in the UK from 30 October to 27 November 2026. London and Manchester run from 3 to 27 November, while Aberdeen and Cardiff only open from 3 to 6 November. Only people who already booked online are served, and cash is not accepted at the venues.",
-   "tip": "Book your slot on the High Commission portal now and bring your application form, payment slip, appointment printout, return envelope and old passport.",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/10/27/nigeria-immigration-service-extends-uk-passport-intervention-exercise-to-november-27/"
   }
  ]
 }
