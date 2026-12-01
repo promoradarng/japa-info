@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "stories": [
+  {
+   "id": "se-work-permit-salary-dec26",
+   "date": "2026-12-01",
+   "country": "EU",
+   "topic": "Rule change",
+   "kicker": "Sweden pay bar don rise",
+   "headline": "Sweden work permit extensions face higher salary bar from 2 December",
+   "summary": "Sweden's six-month grace period for people extending work permits granted under the old rules ends on 1 December 2026. Any extension application registered with the Swedish Migration Agency from 2 December must show a monthly salary of at least SEK 34,470, which is 90% of the national median. Under the old test, SEK 30,640 (80% of the median) was enough.",
+   "tip": "If you are on a Swedish work permit, compare your payslip with SEK 34,470 a month now, and talk to your employer about a pay rise before your next extension if you fall short.",
+   "source": "Swedish Migration Agency",
+   "url": "https://www.migrationsverket.se/en/you-want-to-extend/work/employee-or-self-employed/employees.html",
+   "lead": true
+  },
+  {
+   "id": "ie-study-refusals-fee-loss-nov26",
+   "date": "2026-11-17",
+   "country": "IE",
+   "topic": "Visa denial",
+   "kicker": "Refusal wahala",
+   "headline": "Irish universities lose over €8m as student visa refusals rise",
+   "summary": "Four Irish universities expect to lose more than €8 million in 2026/27 fees after offer-holders were refused study visas, The PIE News reports, citing RTÉ figures. Atlantic Technological University alone saw 90 accepted applicants refused, TU Dublin about 144 students affected, and Maynooth 94 refusals. The Department of Justice says its assessment rules have not changed and that refused applicants can appeal.",
+   "tip": "If you hold an Irish university offer, show clear proof of funds, a strong study plan and your ties to Nigeria, and if refused, appeal within the deadline on your refusal letter.",
+   "source": "The PIE News",
+   "url": "https://thepienews.com/irish-universities-face-e8m-fee-shortfall-after-student-visa-refusals/"
+  },
   {
    "id": "ca-restoration-fees-dec26",
    "date": "2026-11-28",
@@ -131,8 +156,7 @@
    "summary": "From Sunday 30 November, UK student visa applicants must show more money for living costs: £1,570 a month for study in London (up from £1,529) and £1,203 a month elsewhere (up from £1,171), for up to nine months. The change comes from the Home Office's September statement of changes (HC 584). Applications made before 30 November are judged on the old amounts.",
    "tip": "If your CAS and bank statement are ready, submit before 30 November to use the lower figure; if not, make sure your account shows the new amount for the full 28 days before you apply.",
    "source": "GOV.UK (Home Office)",
-   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible",
-   "lead": true
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
   },
   {
    "id": "ng-passport-factory-may27",
@@ -460,30 +484,6 @@
    "tip": "If you plan to settle in the UK, keep your pay slips, tax records and English results organised from day one, and watch gov.uk for the start date.",
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/news/home-secretary-unveils-new-rules-for-migrants-settling-in-the-uk"
-  },
-  {
-   "id": "us-cdc-attestation-nov26",
-   "date": "2026-11-03",
-   "country": "US",
-   "topic": "Rule change",
-   "kicker": "New form",
-   "headline": "US now requires a health declaration from every air passenger",
-   "summary": "From 3 November, everyone flying to the United States, whatever their nationality, must sign a CDC form saying they have not been in the Democratic Republic of the Congo in the previous 21 days. Airlines must check the form before boarding, and it also applies to people connecting through a US airport. The order is set to run until 18 December unless CDC changes it.",
-   "tip": "Fill in the form at check-in or at the airport, and carry your travel history details in case the airline asks.",
-   "source": "CDC / Federal Register",
-   "url": "https://www.cdc.gov/port-health/legal-authorities/attestation-order.html"
-  },
-  {
-   "id": "uk-budget-graduate-oct26",
-   "date": "2026-10-28",
-   "country": "UK",
-   "topic": "Students",
-   "kicker": "Grad Visa Lifeline",
-   "headline": "UK Budget plans to keep two-year Graduate visa for some universities' students",
-   "summary": "The 28 October Budget says graduates of universities with strong immigration compliance and good job outcomes will keep a two-year Graduate visa, softening the planned cut to 18 months from 1 January 2027. The government has not yet said which universities qualify, what counts as good outcomes, or when this starts. Until rules are published, the 18-month cut stays the working assumption for applications made from 1 January.",
-   "tip": "If you finish your course soon, apply for the Graduate visa before 31 December 2026 to lock in two years, and ask your university about its compliance status before you pay a deposit.",
-   "source": "Times Higher Education",
-   "url": "https://www.timeshighereducation.com/node/745763"
   }
  ]
 }
