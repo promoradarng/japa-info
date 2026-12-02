@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "stories": [
+  {
+   "id": "uk-graduate-visa-2yr-deadline-dec26",
+   "date": "2026-12-02",
+   "country": "UK",
+   "topic": "Timing",
+   "kicker": "Clock dey tick",
+   "headline": "UK Graduate visa: apply by 31 December to keep two years",
+   "summary": "GOV.UK confirms that a Graduate visa applied for on or before 31 December 2026 runs for 2 years, but applications from 1 January 2027 get only 18 months for bachelor's and master's graduates. PhD graduates still get 3 years. You must apply from inside the UK before your Student visa expires, and the fee is £937 plus the health surcharge.",
+   "tip": "If your university has already reported your course as complete, apply for the Graduate visa before 31 December; if not, ask your international student office today whether your completion can be reported in time.",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/graduate-visa",
+   "lead": true
+  },
+  {
+   "id": "uk-expired-brp-31dec-dec26",
+   "date": "2026-12-01",
+   "country": "UK",
+   "topic": "Visa warning",
+   "kicker": "Old BRP expiring",
+   "headline": "Expired BRPs stop working for UKVI account access after 31 December",
+   "summary": "All UK Biometric Residence Permits have now expired and been replaced by eVisas. GOV.UK says an expired BRP can still be used only to create a UKVI account, view your eVisa, get a share code or apply to extend, and only for 24 months after its printed expiry date or until 31 December 2026, whichever comes first. Ahead of Christmas travel, the Home Office is also reminding residents that airlines can refuse boarding if the passport linked to their eVisa does not match the one they travel with.",
+   "tip": "If you still have not opened a UKVI account, do it with your old BRP before 31 December, and add any renewed passport to the account before you fly home for Christmas.",
+   "source": "GOV.UK / Vanguard",
+   "url": "https://www.gov.uk/biometric-residence-permits"
+  },
+  {
+   "id": "ca-study-cap-2027-dec26",
+   "date": "2026-12-01",
+   "country": "CA",
+   "topic": "Students",
+   "kicker": "Cap still dey",
+   "headline": "Canada sets 2027 student cap: 309,670 PAL-required applications",
+   "summary": "IRCC says it will accept at most 309,670 study permit applications in 2027 from students who need a provincial attestation letter (PAL/TAL), the same allocations provinces had in 2026. It expects to issue up to 403,000 study permits, including 150,000 for new arrivals, slightly fewer than the 408,000 planned for 2026. Master's and PhD students at public institutions stay exempt from the PAL requirement.",
+   "tip": "If you are applying for a Canadian college or undergraduate place for 2027, ask the school early when it will issue your PAL, because each province's share is limited.",
+   "source": "IRCC (canada.ca)",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html"
+  },
   {
    "id": "se-work-permit-salary-dec26",
    "date": "2026-12-01",
@@ -11,8 +48,7 @@
    "summary": "Sweden's six-month grace period for people extending work permits granted under the old rules ends on 1 December 2026. Any extension application registered with the Swedish Migration Agency from 2 December must show a monthly salary of at least SEK 34,470, which is 90% of the national median. Under the old test, SEK 30,640 (80% of the median) was enough.",
    "tip": "If you are on a Swedish work permit, compare your payslip with SEK 34,470 a month now, and talk to your employer about a pay rise before your next extension if you fall short.",
    "source": "Swedish Migration Agency",
-   "url": "https://www.migrationsverket.se/en/you-want-to-extend/work/employee-or-self-employed/employees.html",
-   "lead": true
+   "url": "https://www.migrationsverket.se/en/you-want-to-extend/work/employee-or-self-employed/employees.html"
   },
   {
    "id": "ie-study-refusals-fee-loss-nov26",
@@ -304,19 +340,6 @@
    "url": "https://www.premiumtimesng.com/news/top-news/924951-us-revokes-over-6000-visas-in-its-birth-tourism-crackdown.html"
   },
   {
-   "id": "de-abuja-visa-closure-dec26",
-   "date": "2026-10-22",
-   "country": "DE",
-   "topic": "Timing",
-   "kicker": "Abuja shut",
-   "headline": "German embassy in Abuja closes visa section for December and January",
-   "summary": "Germany's embassy in Abuja says its visa section will be shut through December 2026 and January 2027 because of building work. During that time, visa applicants who would normally go to Abuja must apply at the German Consulate General in Lagos. No exact reopening date was given, and it is not clear whether Lagos will release extra appointments to cover the demand.",
-   "tip": "If you live in the North and need a German visa before February, book a Lagos appointment early and budget for the trip.",
-   "source": "Legit.ng",
-   "url": "https://www.legit.ng/nigeria/1737396-german-embassy-abuja-close-visa-section-2-months-nigerians-alternative/",
-   "embed": "https://x.com/GERinNigeria/status/2112904151650677247"
-  },
-  {
    "id": "us-dos-rule-struck-nov26",
    "date": "2026-11-16",
    "country": "US",
@@ -426,18 +449,6 @@
    "url": "https://www.immigration.govt.nz/about-us/news-centre/changes-for-resident-visa-applications-if-dependent-children-are-unlawfully-in-new-zealand/"
   },
   {
-   "id": "ng-visa-refusal-costs-nov26",
-   "date": "2026-11-02",
-   "country": "EU",
-   "topic": "Visa denial",
-   "kicker": "Money down drain",
-   "headline": "Nearly half of Nigerian Schengen visa applications refused in 2025",
-   "summary": "A Foreign Affairs ministry analysis reported by Sunday Punch and BusinessDay puts Nigeria's Schengen refusal rate at 46.9% in 2025, with Belgium, Spain and France refusing the most. Failed Schengen applications alone cost Nigerians about €11.5 million in fees that are never refunded. The same report puts UK refusals at 35.4% in early 2026 and Canadian study permit refusals at about 75%.",
-   "tip": "Before paying any visa fee, check that your bank statements, ties to Nigeria and travel plan clearly match the visa you are asking for.",
-   "source": "BusinessDay",
-   "url": "https://businessday.ng/news/article/nigerians-lose-billions-annually-to-non-refundable-visa-fees-and-strict-global-rejection-rates/"
-  },
-  {
    "id": "de-lagos-visa-capacity-nov26",
    "date": "2026-11-06",
    "country": "DE",
@@ -472,18 +483,6 @@
    "tip": "Study permit places stay tight, so apply early with a strong study plan and clear proof of funds.",
    "source": "The Canadian Press / BNN Bloomberg",
    "url": "https://www.bnnbloomberg.ca/business/politics/2026/11/05/ottawa-to-shift-more-temporary-residents-to-permanent-status-as-broad-levels-flatten/"
-  },
-  {
-   "id": "uk-settlement-10yr-nov26",
-   "date": "2026-11-02",
-   "country": "UK",
-   "topic": "Rule change",
-   "kicker": "Long wait",
-   "headline": "UK sets 10 years as the normal wait for permanent settlement",
-   "summary": "The Home Secretary told Parliament on 2 November that most migrants will now wait ten years before settling, up from five. Higher earners above £50,271 and some public service workers can still settle after five years, and the top earners after three. Applicants must also show clean records, strong English, no public debts and steady National Insurance payments. No start date was given in the announcement.",
-   "tip": "If you plan to settle in the UK, keep your pay slips, tax records and English results organised from day one, and watch gov.uk for the start date.",
-   "source": "GOV.UK",
-   "url": "https://www.gov.uk/government/news/home-secretary-unveils-new-rules-for-migrants-settling-in-the-uk"
   }
  ]
 }
