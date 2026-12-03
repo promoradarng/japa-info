@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "stories": [
+  {
+   "id": "de-abuja-visa-section-closed-dec26",
+   "date": "2026-12-01",
+   "country": "DE",
+   "topic": "Timing",
+   "kicker": "Abuja don lock",
+   "headline": "German Embassy Abuja visa section shut for December and January",
+   "summary": "The German Embassy in Abuja said in October that its visa section would stay closed through December 2026 and January 2027 because of construction work, and that closure has now begun. Visa applications and appointments normally handled in Abuja go to the German Consulate General in Lagos instead. No reopening date beyond January has been given.",
+   "tip": "If you live in the north and planned to apply for a German visa in Abuja, book a slot at the Lagos consulate now through the official channels and plan for the trip to Lagos.",
+   "source": "Legit.ng / German Mission in Nigeria",
+   "url": "https://www.legit.ng/nigeria/1737396-german-embassy-abuja-close-visa-section-2-months-nigerians-alternative/",
+   "embed": "https://x.com/GERinNigeria/status/2112904151650677247"
+  },
+  {
+   "id": "uk-nigeria-study-refusal-18pc-dec26",
+   "date": "2026-12-01",
+   "country": "UK",
+   "topic": "Visa denial",
+   "kicker": "Red flag",
+   "headline": "Nearly 1 in 5 Nigerian UK study visa applications now refused",
+   "summary": "A PIE News analysis of Home Office figures published on 1 December shows the refusal rate for Nigerian study visa applicants jumped from 4.5% to 18.8% in the year to September 2026. That puts Nigeria in the 'red' risk band that UK universities watch closely, because sponsors whose students are refused too often can lose their licence. Across sub-Saharan Africa, study visa numbers fell 31%.",
+   "tip": "Expect universities to check Nigerian applicants harder before issuing a CAS, so keep your funds, transcripts and reasons for your course ready and consistent from the start.",
+   "source": "The PIE News",
+   "url": "https://thepienews.com/uks-biggest-study-visa-markets-are-now-the-riskiest"
+  },
   {
    "id": "uk-graduate-visa-2yr-deadline-dec26",
    "date": "2026-12-02",
@@ -459,30 +484,6 @@
    "tip": "Book German visa appointments only through the official consulate and service provider websites, and check often for newly released slots.",
    "source": "Legit.ng / The Guardian",
    "url": "https://www.legit.ng/world/europe/1739997-germany-increase-visa-slots-nigeria-priority-partner/"
-  },
-  {
-   "id": "au-student-funds-consult-nov26",
-   "date": "2026-11-05",
-   "country": "AU",
-   "topic": "Students",
-   "kicker": "Money wahala",
-   "headline": "Australia may make students park funds in an Australian bank first",
-   "summary": "Australia's Home Affairs department is consulting on tougher Genuine Student rules and new proof-of-funds options. Three of the four options would make applicants hold money in an Australian bank account in their own name before applying, from half of total course and living costs up to a full first year. No decision has been made; submissions close on 23 November 2026.",
-   "tip": "If you plan to study in Australia in 2027, start building documented savings now and watch homeaffairs.gov.au for the final money rules.",
-   "source": "ICEF Monitor",
-   "url": "https://monitor.icef.com/2026/11/amidst-high-visa-refusal-rates-and-falling-commencements-australian-government-opens-consultation-on-reforms-to-genuine-student-test-and-financial-requirements/"
-  },
-  {
-   "id": "ca-levels-2027-nov26",
-   "date": "2026-11-05",
-   "country": "CA",
-   "topic": "Rule change",
-   "kicker": "Same numbers",
-   "headline": "Canada keeps 2027 targets: 380,000 new PRs, 150,000 new students",
-   "summary": "Canada's new immigration plan, released with the federal budget on 5 November, holds permanent resident admissions at 380,000 a year for 2027 to 2029. New temporary arrivals are capped at 370,000 a year, split into 220,000 workers and 150,000 students. Ottawa also plans to give permanent status to many people already in Canada on temporary permits.",
-   "tip": "Study permit places stay tight, so apply early with a strong study plan and clear proof of funds.",
-   "source": "The Canadian Press / BNN Bloomberg",
-   "url": "https://www.bnnbloomberg.ca/business/politics/2026/11/05/ottawa-to-shift-more-temporary-residents-to-permanent-status-as-broad-levels-flatten/"
   }
  ]
 }
