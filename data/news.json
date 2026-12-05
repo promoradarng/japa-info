@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "stories": [
+  {
+   "id": "uk-earned-settlement-jan27-dec26",
+   "date": "2026-12-04",
+   "country": "UK",
+   "topic": "Rule change",
+   "kicker": "ILR wahala",
+   "headline": "UK's 10-year settlement rules due this month, starting January 2027",
+   "summary": "The government says the first stage of its 'earned settlement' plan will be laid before Parliament in December 2026 and take effect in January 2027, with more changes in 2027 and 2028. The plan makes 10 years the normal wait for indefinite leave to remain, with shorter routes for high earners, some public service workers and care workers earning at least £25,000. It applies to people already in the UK too, and the government has refused to exempt those who arrived before 2021; a Lords committee said on 4 December that migrants and employers still lack clear details.",
+   "tip": "If you are close to qualifying for ILR under the current five-year rules, check your exact eligibility date now and apply as soon as you qualify, because applications are judged under the rules in force when they are decided.",
+   "source": "EIN / GOV.UK",
+   "url": "https://www.ein.org.uk/news/lords-committee-seeks-greater-clarity-scale-and-impact-earned-settlement-changes"
+  },
+  {
+   "id": "ca-nigeria-processing-times-dec26",
+   "date": "2026-12-03",
+   "country": "CA",
+   "topic": "Timing",
+   "kicker": "Long queue",
+   "headline": "Canada visitor visas from Nigeria now take about 94 days",
+   "summary": "IRCC's processing estimates updated on 2 December show a Canada visitor visa applied for from Nigeria takes about 94 days, far longer than from India (34 days) or the Philippines (20 days). Study permits from Nigeria take about 11 weeks, down from 12, and work permits about 9 weeks, down from 10. These are estimates and individual files can take longer.",
+   "tip": "Apply for a Canada visitor visa at least four months before your travel date, and three months ahead for a study permit, and check IRCC's processing-times tool on the day you apply.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/temporary-residence-applicants-see-shorter-wait-times-ircc-data-shows-1283148.html"
+  },
   {
    "id": "ie-expired-irp-travel-dec26",
    "date": "2026-12-01",
@@ -460,30 +484,6 @@
    "tip": "Only trust job offers you can match to the community's official list of designated employers, and never pay anyone for a 'rural job offer'.",
    "source": "Immigration, Refugees and Citizenship Canada",
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/canada-creates-a-permanent-immigration-pathway-to-help-rural-communities-attract-and-retain-talent0.html"
-  },
-  {
-   "id": "uk-visa-applications-oct26",
-   "date": "2026-11-12",
-   "country": "UK",
-   "topic": "Students",
-   "kicker": "Numbers drop",
-   "headline": "UK student visa applications down 20% in a year, care worker applications down 61%",
-   "summary": "Home Office figures released on 12 November show 349,900 student main applications in the year to October 2026, 20% fewer than a year earlier, while student dependant applications fell 32%. Skilled Worker applications dropped 42% and Health and Care Worker applications fell 61%. The cuts follow tighter rules on dependants, salaries and overseas care recruitment.",
-   "tip": "Fewer applicants does not mean easier approval: prepare full funds proof and a clear study plan, and check your university is still sponsoring Nigerian students.",
-   "source": "UK Home Office (GOV.UK)",
-   "url": "https://www.gov.uk/government/statistics/monthly-entry-clearance-visa-applications-october-2026"
-  },
-  {
-   "id": "nz-child-status-residence-nov26",
-   "date": "2026-11-10",
-   "country": "NZ",
-   "topic": "Rule change",
-   "kicker": "Pikin first",
-   "headline": "New Zealand won't grant parents residence while a child is unlawful",
-   "summary": "Immigration New Zealand says that for residence applications lodged from 12 November 2026, a parent or other secondary applicant cannot be approved while a dependent child is in the country without a valid visa. The child must first get a proper visa or leave New Zealand, and dropping the child from the application does not get around the rule. Applications lodged before 12 November are decided under the old rules.",
-   "tip": "If any child in your family has an expired New Zealand visa, sort out their status before you lodge a residence application.",
-   "source": "Immigration New Zealand",
-   "url": "https://www.immigration.govt.nz/about-us/news-centre/changes-for-resident-visa-applications-if-dependent-children-are-unlawfully-in-new-zealand/"
   }
  ]
 }
