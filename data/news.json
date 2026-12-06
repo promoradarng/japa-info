@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "stories": [
+  {
+   "id": "uk-salary-list-ends-31dec-dec26",
+   "date": "2026-12-06",
+   "country": "UK",
+   "topic": "Timing",
+   "kicker": "Last call",
+   "headline": "UK Immigration Salary List discount ends for sponsorships after 31 December",
+   "summary": "Under the Home Office's Immigration Rules appendix, almost every job on the Immigration Salary List drops off for certificates of sponsorship issued on or after 31 December 2026; only care worker and senior care worker codes run on to July 2028. While a job is on the list, a Skilled Worker can be paid from £33,400 instead of the usual £41,700 floor and pays lower visa fees. The interim Temporary Shortage List for medium-skilled jobs ends on the same date, and the government has not yet confirmed what will replace it.",
+   "tip": "If a UK employer has offered you a job on the Immigration Salary List, ask them to assign your certificate of sponsorship before 31 December, then apply within its validity.",
+   "source": "GOV.UK (Home Office)",
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-immigration-salary-list"
+  },
+  {
+   "id": "ca-noc-2026-codes-dec26",
+   "date": "2026-12-02",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "Check your code",
+   "headline": "Canada's new 2026 job codes reshuffle 24 occupation groups",
+   "summary": "Canada has published NOC 2026, an update of the job classification used for Express Entry, provincial nominee programmes, spousal open work permits and employer work permits. Changes touch 24 occupation groups, moving titles such as UI designer, landscaper, health aide and early childhood educator assistant into different codes. IRCC and the provinces have not yet said when they will switch to the new codes, and CIC News reported the official comparison tables briefly went offline on 3 December.",
+   "tip": "If you are building an Express Entry or PNP profile, compare your actual duties with the NOC 2026 description for your job and watch for IRCC's switch-over date before you submit.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/canada-shuffles-official-classifications-impacting-24-sets-of-occupations-1283095.html"
+  },
+  {
+   "id": "ng-spousal-residence-permit-dec26",
+   "date": "2026-12-01",
+   "country": "NG",
+   "topic": "Rule change",
+   "kicker": "Oyinbo spouse",
+   "headline": "Nigeria launches five-year residence permit for foreign spouses",
+   "summary": "Interior Minister Olubunmi Tunji-Ojo launched a Spousal Residence Permit framework in Abuja on 1 December for foreign nationals married to Nigerians, with a fixed fee for a five-year permit. Spouses who can prove at least 15 years of legal residence will not have to restart their applications, and naturalised spouses can now renew Nigerian passports in Nigeria or abroad without travelling to Abuja. The ministry says it will check marriages with unannounced visits to weed out sham unions.",
+   "tip": "If you live abroad with a foreign spouse and plan to move home, gather your marriage certificate and proof of their past residence in Nigeria, and confirm the fee on the official Interior Ministry or NIS portal before paying anyone.",
+   "source": "Premium Times",
+   "url": "https://www.premiumtimesng.com/news/top-news/929477-fg-introduces-new-spousal-residence-permit-framework-for-foreign-spouses-of-nigerians.html"
+  },
   {
    "id": "uk-earned-settlement-jan27-dec26",
    "date": "2026-12-04",
@@ -448,42 +484,6 @@
    "tip": "If an employer offers you a 407 training place, make sure their nomination is approved first, then lodge from Nigeria and wait there for the decision.",
    "source": "Department of Home Affairs (Australia)",
    "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-training-visa-407-application-rules"
-  },
-  {
-   "id": "au-485-family-rule-nov26",
-   "date": "2026-11-13",
-   "country": "AU",
-   "topic": "Rule change",
-   "kicker": "Family door close",
-   "headline": "Australia stops graduates adding family to 485 visas later",
-   "summary": "From 13 November 2026, partners and children can only be included in a Temporary Graduate (subclass 485) visa if they apply together with the graduate in one combined application. In most cases they must already have been on the graduate's Student or 485 visa as dependants, or be a child born after that visa was granted; joining later as a subsequent entrant is no longer possible. Applications lodged before 13 November are decided under the old rules.",
-   "tip": "If you are studying in Australia and plan to bring a spouse or child, add them to your Student visa now and lodge your 485 together with them.",
-   "source": "Department of Home Affairs (Australia)",
-   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-temporary-graduate-visa-subclass-485-family-member-rules"
-  },
-  {
-   "id": "ca-extra-pr-spaces-nov26",
-   "date": "2026-11-10",
-   "country": "CA",
-   "topic": "Rule change",
-   "kicker": "Queue don move",
-   "headline": "Canada sets aside 45,000 extra PR places for spouses of Canadians in 2027",
-   "summary": "IRCC says it will use extra permanent residence spaces in 2027 to clear applications that are already waiting, including up to 45,000 for spouses, common-law partners and dependent children of Canadian citizens and permanent residents who live in Canada. A further 100,000 places will go to workers already in Canadian communities, chosen with the provinces. No new programme is opening, and people who have already applied do not need to contact IRCC.",
-   "tip": "If your spousal PR file is pending, keep your address, passport and contact details up to date in your IRCC account so nothing slows it down.",
-   "source": "Immigration, Refugees and Citizenship Canada",
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/canada-takes-action-to-efficiently-process-existing-permanent-residence-applications-for-ukrainians-and-hong-kongers.html"
-  },
-  {
-   "id": "ca-rural-pr-permanent-nov26",
-   "date": "2026-11-09",
-   "country": "CA",
-   "topic": "Rule change",
-   "kicker": "Village route",
-   "headline": "Canada makes its rural immigration route to PR permanent",
-   "summary": "Canada has turned its Rural Community Immigration Pilot into a permanent programme, with 5,500 admission spaces planned in the 2027-2029 levels plan. The 14 current communities, including Sudbury, Thunder Bay, Brandon and Moose Jaw, stay in, and more will be added later. Candidates still need a job offer from an employer the community has designated, plus a community recommendation.",
-   "tip": "Only trust job offers you can match to the community's official list of designated employers, and never pay anyone for a 'rural job offer'.",
-   "source": "Immigration, Refugees and Citizenship Canada",
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/canada-creates-a-permanent-immigration-pathway-to-help-rural-communities-attract-and-retain-talent0.html"
   }
  ]
 }
