@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "stories": [
+  {
+   "id": "uk-ofs-intl-drop-15pc-dec26",
+   "date": "2026-12-03",
+   "country": "UK",
+   "topic": "Students",
+   "kicker": "School money palava",
+   "headline": "UK regulator: international recruitment down 15%, 73 universities under money pressure",
+   "summary": "England's Office for Students said on 3 December that international student recruitment has fallen 15% year on year, with postgraduate entrants down almost 19%, leaving universities about £1 billion short of the income they planned for. It now rates 58 institutions as having actual financial concerns and 15 as acute. The regulator says it is working closely with those providers so students are protected if any course or campus closes.",
+   "tip": "Before you pay a UK deposit, ask the university about its student protection plan and what happens to your fees and visa if your course is cut, and get the answer in writing.",
+   "source": "Office for Students",
+   "url": "https://www.officeforstudents.org.uk/news-blog-and-events/press-and-media/institutions-should-take-a-much-more-conservative-approach-to-financial-planning-ofs/"
+  },
+  {
+   "id": "nz-smc-priority-change-dec26",
+   "date": "2026-11-30",
+   "country": "NZ",
+   "topic": "Rule change",
+   "kicker": "Queue shake-up",
+   "headline": "New Zealand drops fast-track for some skilled migrant residence applicants",
+   "summary": "From 30 November, Immigration New Zealand no longer fast-tracks Skilled Migrant Category residence applications just because the applicant can claim the full six points without any work experience, for example from a doctorate or very high pay. Applicants working in, or offered, a Green List Tier 1 job still go to the front of the queue. INZ can also now group similar applications, such as those for the same occupation or employer, and process those groups first.",
+   "tip": "If you are in New Zealand and lodging a Skilled Migrant Category application, expect a longer wait unless your job is on Green List Tier 1, and keep your work visa valid while you wait.",
+   "source": "Immigration New Zealand",
+   "url": "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-39.pdf"
+  },
   {
    "id": "uk-salary-list-ends-31dec-dec26",
    "date": "2026-12-06",
@@ -437,18 +461,6 @@
    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/"
   },
   {
-   "id": "us-birth-tourism-revocations-nov26",
-   "date": "2026-11-13",
-   "country": "US",
-   "topic": "Visa warning",
-   "kicker": "Belle visa wahala",
-   "headline": "US says it has cancelled over 6,000 visas linked to birth tourism",
-   "summary": "The US State Department's Birth Tourism Prevention Task Force says it has now revoked more than 6,000 visas held by people who travelled to give birth in America so the child gets US citizenship, or who helped arrange such trips. A month earlier the figure was about 4,000, and the department says it is still identifying others. It did not say how many of those affected were Nigerian.",
-   "tip": "Never use a US visitor visa to travel for childbirth or to help someone else do so; it can cost you the visa and future applications.",
-   "source": "Premium Times",
-   "url": "https://www.premiumtimesng.com/news/top-news/924951-us-revokes-over-6000-visas-in-its-birth-tourism-crackdown.html"
-  },
-  {
    "id": "us-dos-rule-struck-nov26",
    "date": "2026-11-16",
    "country": "US",
@@ -472,18 +484,6 @@
    "source": "British High Commission Nigeria (via Legit.ng)",
    "url": "https://www.legit.ng/world/europe/1741667-japa-uk-releases-public-advisory-visa-application/",
    "embed": "https://x.com/UKinNigeria/status/2122329108860301354"
-  },
-  {
-   "id": "au-407-offshore-nov26",
-   "date": "2026-11-12",
-   "country": "AU",
-   "topic": "Rule change",
-   "kicker": "Apply from outside",
-   "headline": "Australia's Training visa (407) now only for applicants outside Australia",
-   "summary": "From 12 November 2026, a new application for Australia's Training visa (subclass 407) is only valid if you lodge it while outside Australia, and you must also be outside Australia when the visa is granted. An application made from inside Australia under the new rule is treated as invalid and gets no bridging visa, even if the online system accepts it. Valid applications lodged before 12 November are still decided under the old rules, and existing 407 visas are not cancelled.",
-   "tip": "If an employer offers you a 407 training place, make sure their nomination is approved first, then lodge from Nigeria and wait there for the decision.",
-   "source": "Department of Home Affairs (Australia)",
-   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-training-visa-407-application-rules"
   }
  ]
 }
