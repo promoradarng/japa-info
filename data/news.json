@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "stories": [
+  {
+   "id": "us-overstay-extension-warning-dec26",
+   "date": "2026-12-08",
+   "country": "US",
+   "topic": "Visa warning",
+   "kicker": "No overstay o",
+   "headline": "US Mission: ask USCIS for more time before your visa stay ends",
+   "summary": "The US Mission in Nigeria warned on 8 December that overstaying in America is not just a personal problem, because it can hurt the travel chances of other Nigerians. It said emergencies do not cancel the duty to obey visa terms. Anyone who genuinely needs to stay longer must file an extension request with US Citizenship and Immigration Services before their authorised stay runs out, not after.",
+   "tip": "Check the date on your I-94 record (not just the visa stamp) and, if you truly need more time, file your extension with USCIS well before that date and keep the receipt.",
+   "source": "Legit.ng / US Mission Nigeria",
+   "url": "https://www.legit.ng/world/us/1745581-us-embassy-explains-how-nigerians-apply-visa-extension/",
+   "embed": "https://x.com/USinNigeria/status/2130306403503935947"
+  },
+  {
+   "id": "fr-student-funds-892-dec26",
+   "date": "2026-12-01",
+   "country": "FR",
+   "topic": "Students",
+   "kicker": "Money don rise",
+   "headline": "France raises student residence permit funds to €891.80 a month",
+   "summary": "Since 1 December, foreign students applying for or renewing a French student residence permit must show at least €891.80 a month, up from €877.50. The figure is tied to 47% of France's minimum wage, which went up on the same date. Applications filed before 1 December are assessed at the old amount.",
+   "tip": "If you are applying for a French student visa or renewing your titre de séjour, show at least €891.80 a month (about €10,700 a year) in your bank or sponsor documents.",
+   "source": "Service-Public.fr (French government)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231"
+  },
   {
    "id": "uk-bucks-licence-revoked-dec26",
    "date": "2026-12-03",
@@ -460,30 +485,6 @@
    "tip": "If you want to study or work in Australia, apply for that visa from Nigeria; do not plan to enter as a visitor and switch, and lodge any visitor application you have ready before 28 November.",
    "source": "Vialto Partners",
    "url": "https://vialtopartners.com/regional-alerts/australia-immigration-stricter-visitor-visa-rules-no-further-stay-condition-mandatory-from-28-november-2026"
-  },
-  {
-   "id": "us-new-enrolment-drop-nov26",
-   "date": "2026-11-16",
-   "country": "US",
-   "topic": "Students",
-   "kicker": "Fewer arrivals",
-   "headline": "New international students at US universities down 15% this autumn",
-   "summary": "The Institute of International Education says US colleges hosted about 1.15 million international students in 2025/26, but its autumn 2026 snapshot of more than 800 institutions shows total international enrolment down 9% and new enrolment down 15%. The fall in graduate numbers came mainly from fewer master's students. Most Nigerians cannot get new US student visas while the January 2026 suspension remains in place.",
-   "tip": "If the US is closed to you for now, compare UK, Canadian, Irish or German master's options and their intake deadlines rather than waiting on a US place.",
-   "source": "Institute of International Education",
-   "url": "https://www.iie.org/news/u-s-colleges-and-universities-host-1-1m-international-students-in-2025-2026-school-year/"
-  },
-  {
-   "id": "uk-commonwealth-shared-dec26",
-   "date": "2026-11-18",
-   "country": "UK",
-   "topic": "Students",
-   "kicker": "Free master's",
-   "headline": "Commonwealth Shared Scholarships for UK master's close 8 December",
-   "summary": "Applications are open for the 2027/28 Commonwealth Shared Scholarships, which pay for a one-year master's at a UK university starting in September or October 2027, and Nigerians are eligible. The award covers full tuition, a return flight and a monthly living allowance of £1,712, or £2,000 in the London area. The closing time is 16:00 GMT on 8 December 2026.",
-   "tip": "Apply through the Commonwealth Scholarship Commission's own site, check that your chosen university and course are on the shared scholarship list, and submit well before 8 December.",
-   "source": "Commonwealth Scholarship Commission in the UK",
-   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/"
   }
  ]
 }
