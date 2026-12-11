@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "stories": [
+  {
+   "id": "uk-hc791-settlement-tsl-dec26",
+   "date": "2026-12-10",
+   "country": "UK",
+   "topic": "Rule change",
+   "kicker": "New rules land",
+   "headline": "UK lays 10-year settlement law and new shortage list from January",
+   "summary": "The Home Office laid Statement of Changes HC 791 before Parliament on 10 December. From 27 January 2027 most Skilled Workers will need 10 years in the UK before indefinite leave to remain, while care, health and education workers earning at least £25,000, and people earning £50,271 or more, can still qualify after five years. From 1 January 2027 the Immigration Salary List is scrapped and a new Temporary Shortage List of 28 mostly trade and technician jobs takes over, though sponsorships issued before 1 January are judged under the old rules.",
+   "tip": "If you are near five years on a Skilled Worker visa, apply for settlement before 27 January 2027 if you qualify; if you have a UK job offer on the salary list, ask the employer to assign your certificate of sponsorship before 1 January.",
+   "source": "GOV.UK (HC 791)",
+   "url": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes",
+   "lead": true
+  },
+  {
+   "id": "us-75-country-visa-review-mar27-dec26",
+   "date": "2026-12-09",
+   "country": "US",
+   "topic": "Visa denial",
+   "kicker": "Second chance",
+   "headline": "US judge orders refused immigrant visas from 75 countries rechecked by March",
+   "summary": "A federal judge in New York ordered the State Department on 9 December to finish reconsidering, by 19 March 2027, immigrant visa applications refused only because of the January 2026 pause on 75 countries, which included Nigeria. Government figures showed about 44,000 affected applications, with only around 6,100 reviewed so far. The order does not guarantee approval, and the government's appeal of the original ruling is still going on.",
+   "tip": "If your US immigrant (green card) visa was refused under the 75-country pause, watch your email and the CEAC status page for contact from the consulate and keep your documents and medicals up to date.",
+   "source": "Envoy Global / Newsweek",
+   "url": "https://www.envoyglobal.com/news-alert/us-court-orders-state-department-to-reprocess-immigrant-visa-applications-affected-by-75-country-visa-suspension/"
+  },
   {
    "id": "us-overstay-extension-warning-dec26",
    "date": "2026-12-08",
@@ -82,8 +107,8 @@
    "topic": "Timing",
    "kicker": "Last call",
    "headline": "UK Immigration Salary List discount ends for sponsorships after 31 December",
-   "summary": "Under the Home Office's Immigration Rules appendix, almost every job on the Immigration Salary List drops off for certificates of sponsorship issued on or after 31 December 2026; only care worker and senior care worker codes run on to July 2028. While a job is on the list, a Skilled Worker can be paid from £33,400 instead of the usual £41,700 floor and pays lower visa fees. The interim Temporary Shortage List for medium-skilled jobs ends on the same date, and the government has not yet confirmed what will replace it.",
-   "tip": "If a UK employer has offered you a job on the Immigration Salary List, ask them to assign your certificate of sponsorship before 31 December, then apply within its validity.",
+   "summary": "Under the Home Office's Immigration Rules appendix, almost every job on the Immigration Salary List drops off for certificates of sponsorship issued on or after 1 January 2027; only care worker and senior care worker codes run on to July 2028. While a job is on the list, a Skilled Worker can be paid from £33,400 instead of the usual £41,700 floor and pays lower visa fees. The interim Temporary Shortage List for medium-skilled jobs ends on the same date, and the government has not yet confirmed what will replace it.",
+   "tip": "If a UK employer has offered you a job on the Immigration Salary List, ask them to assign your certificate of sponsorship before 1 January 2027, then apply within its validity.",
    "source": "GOV.UK (Home Office)",
    "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-immigration-salary-list"
   },
@@ -194,8 +219,7 @@
    "summary": "GOV.UK confirms that a Graduate visa applied for on or before 31 December 2026 runs for 2 years, but applications from 1 January 2027 get only 18 months for bachelor's and master's graduates. PhD graduates still get 3 years. You must apply from inside the UK before your Student visa expires, and the fee is £937 plus the health surcharge.",
    "tip": "If your university has already reported your course as complete, apply for the Graduate visa before 31 December; if not, ask your international student office today whether your completion can be reported in time.",
    "source": "GOV.UK",
-   "url": "https://www.gov.uk/graduate-visa",
-   "lead": true
+   "url": "https://www.gov.uk/graduate-visa"
   },
   {
    "id": "uk-expired-brp-31dec-dec26",
@@ -354,18 +378,6 @@
    "url": "https://thepienews.com/ukvi-rejects-80-of-students-called-to-interview-as-visa-refusals-surge/"
   },
   {
-   "id": "nz-short-term-grad-visa-open-nov26",
-   "date": "2026-11-16",
-   "country": "NZ",
-   "topic": "Students",
-   "kicker": "Now open",
-   "headline": "New Zealand's six-month graduate work visa is now open",
-   "summary": "Since 16 November 2026, international graduates of Level 5 to 7 courses in New Zealand who studied full-time for at least 24 weeks, but whose qualification doesn't qualify for a Post-Study Work Visa, can apply online for a Short-Term Graduate Work Visa. It gives six months of open work rights to job-hunt and move to an employer-sponsored visa, and you need at least NZ$5,000 to support yourself. You must apply within three months of your student visa ending, you get only one, and English, foundation and bridging courses don't count.",
-   "tip": "If your NZ student visa ended after 16 August 2026 or ends soon, check your qualification level and apply through Immigration Online before the three-month window closes.",
-   "source": "Immigration New Zealand",
-   "url": "https://www.immigration.govt.nz/about-us/news-centre/new-short-term-graduate-work-visa-launching-on-16-november-2026/"
-  },
-  {
    "id": "uk-student-funds-rise-30nov26",
    "date": "2026-11-23",
    "country": "UK",
@@ -400,18 +412,6 @@
    "tip": "If you are on a bridging visa in Australia and plan to visit Nigeria for Christmas, lodge your BVB before 30 November or 2 weeks to 3 months before you fly, with evidence of your trip, and don't buy a non-refundable ticket until it is granted.",
    "source": "KPMG / Department of Home Affairs",
    "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-297.html"
-  },
-  {
-   "id": "ie-irp-renew-early-nov26",
-   "date": "2026-11-09",
-   "country": "IE",
-   "topic": "Timing",
-   "kicker": "Renew am now",
-   "headline": "Ireland tells residents travelling at Christmas to renew IRP cards early",
-   "summary": "Immigration Service Delivery says Irish Residence Permit renewals are taking about six to nine weeks because of high demand, and the new card can take up to two more weeks to arrive. It cannot promise a card in time for holiday travel, and emergency re-entry visas are only for genuine emergencies, not planned trips. Your new permission still starts from the old card's expiry date, so applying early costs you nothing.",
-   "tip": "If your IRP card expires before or during a Christmas trip home, apply online for renewal today and keep your proof of application with you.",
-   "source": "Envoy Global / Immigration Service Delivery",
-   "url": "https://www.envoyglobal.com/news-alert/ireland-urges-early-irp-card-renewals-ahead-of-holiday-travel/"
   },
   {
    "id": "uk-evisa-details-check-nov26",
