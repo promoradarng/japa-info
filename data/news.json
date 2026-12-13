@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "stories": [
+  {
+   "id": "ca-cec-draw-550-dec26",
+   "date": "2026-12-09",
+   "country": "CA",
+   "topic": "Timing",
+   "kicker": "Big CEC draw",
+   "headline": "Canada invites 6,000 Canadian Experience Class candidates at score 550",
+   "summary": "IRCC held a Canadian Experience Class round on 9 December that invited 6,000 Express Entry candidates to apply for permanent residence, with a minimum score of 550. It came just two days after another CEC-only round, and CIC News puts 2026 invitations across all draw types at about 164,725. The CEC is only open to people who already have skilled work experience inside Canada.",
+   "tip": "If you are working in Canada on a work permit, keep your Express Entry profile updated with every new month of Canadian experience and fresh language results, because CEC rounds are now coming in quick succession.",
+   "source": "CIC News / IRCC",
+   "url": "https://www.cicnews.com/2026/12/ircc-invites-6000-canadian-experience-class-candidates-to-apply-for-permanent-residence-1283291.html"
+  },
+  {
+   "id": "au-visitor-no-further-stay-dec26",
+   "date": "2026-11-28",
+   "country": "AU",
+   "topic": "Rule change",
+   "kicker": "No switching",
+   "headline": "Australia visitor visas now carry a 'No Further Stay' condition",
+   "summary": "Under new regulations, visitor visa (subclass 600), ETA and eVisitor applications made on or after 28 November 2026 come with condition 8503. Holders generally cannot apply for a student, partner, skilled or other substantive visa while inside Australia unless the condition is waived, which is only granted in serious, unforeseen circumstances. Visas from applications lodged before that date follow the old rules, so their conditions vary.",
+   "tip": "If you plan to study, work or join a partner in Australia, apply for that visa from Nigeria instead of going on a visitor visa and hoping to switch, and check any existing visa's conditions on VEVO.",
+   "source": "AHC Lawyers / MinterEllison",
+   "url": "https://www.ahclawyers.com/news-articles/26/11/18/condition-8503-no-further-stay-becomes-mandatory-on-all-visitor-visas"
+  },
   {
    "id": "us-eo-visa-screening-dec26",
    "date": "2026-12-09",
@@ -460,31 +484,6 @@
    "tip": "If you are a postdoc or lecturer in Canada paid by stipend or grant, update your Express Entry profile to list that experience under NOC 41200.",
    "source": "Immigration, Refugees and Citizenship Canada",
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/express-entry-updates-top-researchers-continue-contributing-canada-innovation-ecosystem.html"
-  },
-  {
-   "id": "de-no-flight-ticket-nov26",
-   "date": "2026-11-18",
-   "country": "DE",
-   "topic": "Visa warning",
-   "kicker": "No buy ticket yet",
-   "headline": "German mission: you don't need a paid flight ticket to apply for a visa",
-   "summary": "The German Mission in Nigeria said on X on 18 November that applicants do not have to buy a flight ticket before applying for a German visa. Depending on the visa checklist, a flight reservation or a proposed travel itinerary is enough. The post was the last in its series busting claims made by visa agents.",
-   "tip": "Check the checklist for your visa type on the German Missions in Nigeria website, submit a reservation or itinerary, and buy the actual ticket only after your visa is issued.",
-   "source": "Chronicle NG / German Mission in Nigeria",
-   "url": "https://chronicle.ng/flight-ticket-germany-visa-application/",
-   "embed": "https://x.com/GERinNigeria/status/2122958069189734767"
-  },
-  {
-   "id": "us-cpt-ruling-nov26",
-   "date": "2026-11-17",
-   "country": "US",
-   "topic": "Students",
-   "kicker": "Internship reprieve",
-   "headline": "US judge blocks new limits on student internships (CPT)",
-   "summary": "A federal judge in Boston has stopped the Department of Homeland Security from enforcing two August 2026 directives that narrowed curricular practical training (CPT), the work placements F-1 students do as part of their course. Under the directives, a placement only counted if every student in the programme had to do it, which shut out elective internships taken for credit. The order is a preliminary injunction, so the case continues and the government could still appeal.",
-   "tip": "If you are on an F-1 visa and a CPT placement was cancelled or put on hold, ask your school's international student office (your DSO) whether it can now be authorised again.",
-   "source": "Reuters via The Korea Times",
-   "url": "https://www.koreatimes.co.kr/world/20261118/us-judge-blocks-trump-policy-restricting-foreign-student-work-options"
   }
  ]
 }
