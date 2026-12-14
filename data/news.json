@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "stories": [
+  {
+   "id": "us-uscis-address-10-days-jan27-dec26",
+   "date": "2026-12-09",
+   "country": "US",
+   "topic": "Rule change",
+   "kicker": "Update am fast",
+   "headline": "USCIS: report every address change within 10 days or risk deportation",
+   "summary": "New USCIS policy guidance published on 9 December, taking effect on 8 January 2027, says non-citizens in the US for 30 days or more must tell USCIS directly of any move within 10 days, even with no pending application. Telling the post office or another agency will no longer count, and USCIS will not forward returned mail. Failing to report is a misdemeanour that can carry a fine of up to $5,000 and can make a person deportable.",
+   "tip": "If you are in the US on any visa or status, update your address in your USCIS online account within 10 days of every move and keep a copy of the confirmation.",
+   "source": "USCIS",
+   "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/435b6e7"
+  },
+  {
+   "id": "uk-family-income-genuine-jan27-dec26",
+   "date": "2026-12-10",
+   "country": "UK",
+   "topic": "Rule change",
+   "kicker": "No pad am",
+   "headline": "UK family visas to get stricter checks on sponsors' income from January",
+   "summary": "From 4 January 2027, the UK will add a new test to every spouse, partner and child visa financial requirement under HC 791: caseworkers must be satisfied the job or income relied on is real and has not been manipulated or artificially inflated. There is no transitional protection, so applications decided after that date face the test. The income threshold itself is not changing.",
+   "tip": "If you are sponsoring a spouse or child to the UK, make sure payslips, bank statements and tax records all match, and avoid sudden pay rises or cash deposits just before you apply.",
+   "source": "Free Movement / GOV.UK",
+   "url": "https://freemovement.org.uk/statement-of-changes-hc-791-earned-settlement/"
+  },
   {
    "id": "ca-cec-draw-550-dec26",
    "date": "2026-12-09",
@@ -460,30 +484,6 @@
    "tip": "Don't wait for the new factory: if your passport expires within the next year, renew now through the NIS contactless portal, because many embassies want at least six months' validity.",
    "source": "Arise News",
    "url": "https://www.arise.tv/nigeria-starts-70m-passport-factory-targets-may-2027-production/"
-  },
-  {
-   "id": "nz-online-upgrade-delay-nov26",
-   "date": "2026-11-20",
-   "country": "NZ",
-   "topic": "Timing",
-   "kicker": "System go slow",
-   "headline": "New Zealand visa portal down Sunday after Microsoft outage pushed upgrade back a week",
-   "summary": "Immigration New Zealand says many online visa applications, including student, most visitor, AEWV and partner or child of a worker or student visas, cannot be started or continued from 08:00 to 23:59 NZ time on Sunday 22 November. Some others, including partner or child of a New Zealander visas, go offline briefly between 06:00 and 08:00 on Monday 23 November. The upgrade was first planned for 15–16 November but slipped a week after a global Microsoft outage disrupted INZ systems.",
-   "tip": "If you are applying to New Zealand this weekend, submit before Saturday night Nigerian time or wait until Monday, and save your form often so you do not lose work.",
-   "source": "Immigration New Zealand",
-   "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/applying-online/planned-upgrades/"
-  },
-  {
-   "id": "ca-ee-researchers-nov26",
-   "date": "2026-11-18",
-   "country": "CA",
-   "topic": "Rule change",
-   "kicker": "Postdoc path",
-   "headline": "Canada counts stipend-paid professor and postdoc work for Express Entry",
-   "summary": "IRCC has changed the Express Entry category for researchers with Canadian work experience. Work as a university professor, lecturer or postdoctoral researcher (NOC 41200) now counts even when it is paid through stipends, grants, bursaries or scholarships, and it can earn CRS points. Teaching and research assistant jobs (NOC 41201) no longer qualify for this category.",
-   "tip": "If you are a postdoc or lecturer in Canada paid by stipend or grant, update your Express Entry profile to list that experience under NOC 41200.",
-   "source": "Immigration, Refugees and Citizenship Canada",
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/express-entry-updates-top-researchers-continue-contributing-canada-innovation-ecosystem.html"
   }
  ]
 }
