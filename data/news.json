@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "stories": [
+  {
+   "id": "jp-arrival-card-obey-law-jan27-dec26",
+   "date": "2026-12-08",
+   "country": "JP",
+   "topic": "Rule change",
+   "kicker": "Answer am well",
+   "headline": "Japan arrival card to ask visitors if they will obey Japanese law",
+   "summary": "From January 2027, Japan plans to add a new question to its paper arrival card and the Visit Japan Web online form asking foreign travellers whether they intend to comply with Japanese laws and regulations. It applies to tourists and new arrivals, and foreign residents coming back on a re-entry permit will see it on the re-entry card. Ticking 'No' stops the online form and is expected to lead to questioning and likely refusal of entry, while lying on the card can bring penalties.",
+   "tip": "If you travel to Japan from January, fill in Visit Japan Web before you fly, read each question carefully and tick the right box on each one, because a careless 'No' on the new law question can get you held at the airport.",
+   "source": "Time Out Tokyo",
+   "url": "https://www.timeout.com/tokyo/news/do-you-intend-to-comply-with-japanese-laws-and-regulations-120826"
+  },
   {
    "id": "us-uscis-address-10-days-jan27-dec26",
    "date": "2026-12-09",
@@ -472,18 +484,6 @@
    "tip": "If your CAS and bank statement are ready, submit before 30 November to use the lower figure; if not, make sure your account shows the new amount for the full 28 days before you apply.",
    "source": "GOV.UK (Home Office)",
    "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
-  },
-  {
-   "id": "ng-passport-factory-may27",
-   "date": "2026-11-20",
-   "country": "NG",
-   "topic": "Rule change",
-   "kicker": "Made in Naija",
-   "headline": "Nigeria to print its own passport booklets from May 2027",
-   "summary": "Interior Minister Olubunmi Tunji-Ojo broke ground on 20 November on a $70 million passport booklet factory at the Nigeria Immigration Service headquarters in Abuja, and said local production should start by May 2027. The plant is meant to make six million e-passport booklets a year at first, well above Nigeria's yearly need of about two million, so booklet shortages caused by foreign suppliers and exchange rates should ease. It is privately funded under a concession, and the new factory alone does not promise faster processing.",
-   "tip": "Don't wait for the new factory: if your passport expires within the next year, renew now through the NIS contactless portal, because many embassies want at least six months' validity.",
-   "source": "Arise News",
-   "url": "https://www.arise.tv/nigeria-starts-70m-passport-factory-targets-may-2027-production/"
   }
  ]
 }
