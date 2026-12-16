@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "stories": [
+  {
+   "id": "ie-study-refusals-44pc-dec26",
+   "date": "2026-12-15",
+   "country": "IE",
+   "topic": "Visa denial",
+   "kicker": "Wahala for Dublin",
+   "headline": "Ireland now refuses 44% of long-stay study visa applications",
+   "summary": "Department of Justice figures reported by RTÉ show Ireland's refusal rate for long-stay (Type D) study visas rose from about 24% at the 2024 peak to 44% by the end of October 2026, while applications fell from around 31,000 to under 20,000. Irish universities say refusals could cost them up to €24m this year and that some students lost places because of small document problems or slow decisions. The Department of Justice says its criteria and processing have not changed and officers must be satisfied that study is the main purpose of the trip.",
+   "tip": "If you are applying to study in Ireland, apply as early as AVATS allows (up to three months before travel), check every document for gaps or mismatches, and clearly explain why your course and Ireland fit your career plan and how your funds are sourced.",
+   "source": "RTÉ",
+   "url": "https://rte.ie/news/primetime/2026/1215/1602910-universities-warn-of-24m-hit-as-student-visa-refusal-rates-rise"
+  },
+  {
+   "id": "uk-hidden-caseworker-guidance-dec26",
+   "date": "2026-12-14",
+   "country": "UK",
+   "topic": "Visa denial",
+   "kicker": "Secret rules",
+   "headline": "Home Office changed student visa checks but won't tell universities how",
+   "summary": "A Financial Times freedom of information request, reported by The PIE News, found the Home Office gave caseworkers new instructions for assessing study visas in the second half of 2025, around the time refusals began to climb. It refused to release the details, saying they could help people get round its checks. A senior UKVI official has also said January (winter) intake applications are generally treated as higher risk than September ones.",
+   "tip": "If you are applying for a January UK intake, expect closer checks: make sure your funds, study history and reasons for the course are consistent across your CAS, bank statements and any credibility interview.",
+   "source": "The PIE News / Financial Times",
+   "url": "https://thepienews.com/ft-probe-finds-uk-home-office-has-changed-visa-criteria-but-wont-tell-unis-the-details/"
+  },
   {
    "id": "jp-arrival-card-obey-law-jan27-dec26",
    "date": "2026-12-08",
@@ -460,30 +484,6 @@
    "tip": "Apply for a Canadian visitor visa at least four months before your trip, and show a clear reason to return home, such as a job, business or family ties, with documents to back it up.",
    "source": "Peoples Gazette / CIC News",
    "url": "https://gazettengr.com/nigeria-ranks-fifth-as-canada-approved-816745-visitor-visas-in-eight-months/"
-  },
-  {
-   "id": "uk-student-interviews-84pc-nov26",
-   "date": "2026-11-18",
-   "country": "UK",
-   "topic": "Visa denial",
-   "kicker": "Prepare well o",
-   "headline": "UK judged 84% of interviewed Nigerian students not credible",
-   "summary": "A UK Visas and Immigration briefing seen by The PIE News shows caseworkers found 9,043 of the 11,415 student visa applicants they interviewed between May and October 2026 not credible. For Nigerian applicants the figure was 84%, behind only Nepal and India, and the share of Nigerians called for interview jumped from 7% in 2025 to 21% this year. The most common weak points were little research into the university, not explaining why the UK and the course fit future plans, poor course knowledge, English level and doubts about funds.",
-   "tip": "Before your credibility interview, be ready to explain in your own words why you chose this university, course and the UK, how it fits your career, and exactly where your money comes from.",
-   "source": "The PIE News",
-   "url": "https://thepienews.com/ukvi-rejects-80-of-students-called-to-interview-as-visa-refusals-surge/"
-  },
-  {
-   "id": "uk-student-funds-rise-30nov26",
-   "date": "2026-11-23",
-   "country": "UK",
-   "topic": "Timing",
-   "kicker": "One week left",
-   "headline": "UK student visa funds go up on 30 November",
-   "summary": "From Sunday 30 November, UK student visa applicants must show more money for living costs: £1,570 a month for study in London (up from £1,529) and £1,203 a month elsewhere (up from £1,171), for up to nine months. The change comes from the Home Office's September statement of changes (HC 584). Applications made before 30 November are judged on the old amounts.",
-   "tip": "If your CAS and bank statement are ready, submit before 30 November to use the lower figure; if not, make sure your account shows the new amount for the full 28 days before you apply.",
-   "source": "GOV.UK (Home Office)",
-   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
   }
  ]
 }
