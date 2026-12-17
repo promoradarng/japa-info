@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "stories": [
+  {
+   "id": "uk-transit-without-visa-jan27-dec26",
+   "date": "2026-12-10",
+   "country": "UK",
+   "topic": "Rule change",
+   "kicker": "Transit sorted",
+   "headline": "UK writes visa-free transit back into its rules from 4 January",
+   "summary": "The Home Office's December rule changes put the Transit Without Visa scheme back into the Immigration Rules from 4 January 2027, after it was removed by mistake in March and kept running only as a concession in guidance. Visa nationals such as Nigerians can pass through a UK airport landside without a UK visa if they hold a qualifying document, such as a valid US, Canadian, Australian or New Zealand visa, an EEA or Swiss residence permit, or a valid Irish biometric visa. They must fly in and out, have a confirmed onward booking, and leave by 23:59 the day after arriving.",
+   "tip": "If you are connecting through London, carry the physical visa or residence card that qualifies you (printed e-visas are not accepted) and your onward ticket, or apply for a UK transit visa if you don't hold one.",
+   "source": "GOV.UK (HC 791 explanatory memorandum)",
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+  },
+  {
+   "id": "us-h1b-wage-levels-feb27-dec26",
+   "date": "2026-12-11",
+   "country": "US",
+   "topic": "Rule change",
+   "kicker": "Pay bar don rise",
+   "headline": "US raises minimum pay for H-1B and green card job offers from February",
+   "summary": "The US Department of Labor published a final rule on 11 December that sharply raises the prevailing wage levels employers must pay for H-1B, E-3 and PERM green card jobs. The entry-level wage moves from the 17th to the 34th percentile of local pay for the job, and the top level from the 67th to the 88th. It applies to wage requests and labour applications filed from 9 February 2027, including the next H-1B lottery season, though law firms expect court challenges.",
+   "tip": "If a US employer is sponsoring you, ask them whether they can file your prevailing wage or labour application before 9 February 2027, and check that your offered salary will still meet the new level.",
+   "source": "Mayer Brown",
+   "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/dol-final-rule-raises-h-1b-h-1b1-e-3-and-perm-prevailing-wage-levels"
+  },
   {
    "id": "ie-study-refusals-44pc-dec26",
    "date": "2026-12-15",
@@ -460,30 +484,6 @@
    "tip": "Check if your occupation is on IRCC's high-wage list, and walk away from anyone selling a 'Canada job offer' — officers check that offers are genuine.",
    "source": "IRCC / CIC News",
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html"
-  },
-  {
-   "id": "au-skillselect-immiaccount-nov26",
-   "date": "2026-11-18",
-   "country": "AU",
-   "topic": "Timing",
-   "kicker": "Portal move",
-   "headline": "Australia's SkillSelect moves into ImmiAccount on 28 November",
-   "summary": "Home Affairs has taken SkillSelect offline from 24 to 27 November while it moves into ImmiAccount, with the new system going live on 28 November. Submitted expressions of interest for 189, 190 and 491 skilled visas stay valid, and invitations still inside their 60-day window can be opened in the new portal. Unsubmitted draft EOIs cannot be carried over.",
-   "tip": "If you only had a draft EOI, create an ImmiAccount and start a fresh EOI from 28 November; if yours was already submitted, import it to keep track of it.",
-   "source": "Department of Home Affairs / EIG Law",
-   "url": "https://eiglaw.com/australia-moves-skillselect-to-immiaccount/"
-  },
-  {
-   "id": "ca-visitor-approvals-drop-nov26",
-   "date": "2026-11-19",
-   "country": "CA",
-   "topic": "Visa denial",
-   "kicker": "Canada tight",
-   "headline": "Canada approved 24% fewer visitor visas for Nigerians this year",
-   "summary": "New IRCC figures show Canada approved 26,210 visitor visas for Nigerians between January and August 2026, down from 34,360 in the same months of 2025, even though total approvals worldwide rose by about 11%. Nigeria still ranks fifth among source countries, and August alone was better than a year earlier. IRCC's latest estimate puts a visitor visa decision for applicants in Nigeria at about 98 days, while study permits take about 11 weeks.",
-   "tip": "Apply for a Canadian visitor visa at least four months before your trip, and show a clear reason to return home, such as a job, business or family ties, with documents to back it up.",
-   "source": "Peoples Gazette / CIC News",
-   "url": "https://gazettengr.com/nigeria-ranks-fifth-as-canada-approved-816745-visitor-visas-in-eight-months/"
   }
  ]
 }
