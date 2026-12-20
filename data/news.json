@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "stories": [
+  {
+   "id": "fi-student-permit-rules-2027-dec26",
+   "date": "2026-12-16",
+   "country": "EU",
+   "topic": "Students",
+   "kicker": "Finland tightens",
+   "headline": "Finland makes student families wait a year, adds language proof from October 2027",
+   "summary": "Finland's president signed off on tougher rules for international students on 11 December, and they arrive in stages. From 5 April 2027 most students must hold a Finnish residence permit for a year before their spouse or children can apply to join them, and from 4 October 2027 non-EU students must prove they speak the language their course is taught in. A first package already in force since 8 December makes it easier to cancel or refuse to renew a permit for students who claim social assistance, and the monthly living-funds figure (now about €800) will be set by decree and reviewed every three years.",
+   "tip": "If you plan to study in Finland with your family, budget for at least your first year there alone, and keep the English test result your university accepted plus its written confirmation, because you will need both for a permit applied for from October 2027.",
+   "source": "The PIE News",
+   "url": "https://thepienews.com/finland-to-tie-student-residence-permits-to-language-proficiency/"
+  },
+  {
+   "id": "ca-researchers-draw-500-dec26",
+   "date": "2026-12-17",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "Researchers, una turn!",
+   "headline": "Canada holds first Express Entry draw for researchers, 500 invited at CRS 518",
+   "summary": "IRCC held its first-ever Express Entry round for the Researchers with Canadian Work Experience category on 17 December 2026, inviting 500 candidates to apply for permanent residence. The lowest score invited was 518, and only profiles created before 6 October 2026 at 4:31:49 p.m. UTC qualified. Post-secondary teaching and research assistants (NOC 41201) were taken out of this category in November, so they no longer count.",
+   "tip": "If you work in research in Canada, check that your job code is still on the researchers list and keep your Express Entry profile updated, because category draws like this can invite people well below the general cut-off.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/canada-invites-500-researchers-to-apply-for-permanent-residence-under-new-express-entry-category-1283659.html"
+  },
   {
    "id": "jp-mext-teacher-training-jan27-dec26",
    "date": "2026-12-17",
@@ -460,30 +484,6 @@
    "tip": "If you still have not opened a UKVI account, do it with your old BRP before 31 December, and add any renewed passport to the account before you fly home for Christmas.",
    "source": "GOV.UK / Vanguard",
    "url": "https://www.gov.uk/biometric-residence-permits"
-  },
-  {
-   "id": "ca-study-cap-2027-dec26",
-   "date": "2026-12-01",
-   "country": "CA",
-   "topic": "Students",
-   "kicker": "Cap still dey",
-   "headline": "Canada sets 2027 student cap: 309,670 PAL-required applications",
-   "summary": "IRCC says it will accept at most 309,670 study permit applications in 2027 from students who need a provincial attestation letter (PAL/TAL), the same allocations provinces had in 2026. It expects to issue up to 403,000 study permits, including 150,000 for new arrivals, slightly fewer than the 408,000 planned for 2026. Master's and PhD students at public institutions stay exempt from the PAL requirement.",
-   "tip": "If you are applying for a Canadian college or undergraduate place for 2027, ask the school early when it will issue your PAL, because each province's share is limited.",
-   "source": "IRCC (canada.ca)",
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html"
-  },
-  {
-   "id": "se-work-permit-salary-dec26",
-   "date": "2026-12-01",
-   "country": "EU",
-   "topic": "Rule change",
-   "kicker": "Sweden pay bar don rise",
-   "headline": "Sweden work permit extensions face higher salary bar from 2 December",
-   "summary": "Sweden's six-month grace period for people extending work permits granted under the old rules ends on 1 December 2026. Any extension application registered with the Swedish Migration Agency from 2 December must show a monthly salary of at least SEK 34,470, which is 90% of the national median. Under the old test, SEK 30,640 (80% of the median) was enough.",
-   "tip": "If you are on a Swedish work permit, compare your payslip with SEK 34,470 a month now, and talk to your employer about a pay rise before your next extension if you fall short.",
-   "source": "Swedish Migration Agency",
-   "url": "https://www.migrationsverket.se/en/you-want-to-extend/work/employee-or-self-employed/employees.html"
   }
  ]
 }
