@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "stories": [
+  {
+   "id": "uk-govt-scholarship-sponsor-jan27-dec26",
+   "date": "2026-12-10",
+   "country": "UK",
+   "topic": "Students",
+   "kicker": "Scholarship gist",
+   "headline": "UK lets government-backed scholarship bodies sponsor student visas from 4 January",
+   "summary": "From 4 January 2027, a national government can count as an official financial sponsor for UK Student visas even when the money is paid by a separate body it set up or authorised to hand out study funding. Before now, funding had to come more directly from the government itself. The change was in the Home Office rules published on 10 December.",
+   "tip": "If a Federal Government scholarship agency is paying your fees, ask it for an official sponsor letter saying it was set up or authorised by the government, and check your CAS shows the sponsorship.",
+   "source": "UKCISA",
+   "url": "https://www.ukcisa.org.uk/news/student-update-changes-to-the-immigration-rules-december-2026/"
+  },
+  {
+   "id": "kr-online-visa-ai-review-2027-dec26",
+   "date": "2026-12-07",
+   "country": "KR",
+   "topic": "Rule change",
+   "kicker": "Korea goes online",
+   "headline": "South Korea plans online visa applications with AI review from late 2027",
+   "summary": "South Korea's government announced at a national tourism meeting on 7 December that it will start moving visa applications online in the second half of 2027, with artificial intelligence helping to review them. A new centre will combine e-visa checks and K-ETA processing, and e-visa access will widen to more applicant groups in the first half of 2027. The full list of nationalities and categories has not been published.",
+   "tip": "Until the new system opens, keep applying through the Korean Embassy in Abuja as usual, and ignore anyone selling a 'Korea online visa' link before the government launches one.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/asia/south-korea-travel-rules-2027-visa-changes-visa-free-entry-and-faster-airport-checks-1.500776284"
+  },
+  {
+   "id": "ca-study-permit-cap-2027-dec26",
+   "date": "2026-12-01",
+   "country": "CA",
+   "topic": "Students",
+   "kicker": "Canada cuts again",
+   "headline": "Canada caps 2027 study permit applications at 309,670, with fewer new arrivals",
+   "summary": "IRCC will accept up to 309,670 study permit applications that need a provincial attestation letter in 2027, with each province's share unchanged from 2026. The overall target drops to 403,000 permits, and only 150,000 of those are for new students arriving, down from 155,000. Master's and PhD students at public institutions stay outside the cap.",
+   "tip": "If you are applying for an undergraduate or college course, get your provincial attestation letter (PAL) from your school early, because each province's quota can run out.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/canada-sets-study-permit-cap-for-2027-1283086.html"
+  },
   {
    "id": "fi-student-permit-rules-2027-dec26",
    "date": "2026-12-16",
@@ -207,18 +243,6 @@
    "url": "https://www.cicnews.com/2026/12/ircc-invites-6000-canadian-experience-class-candidates-to-apply-for-permanent-residence-1283291.html"
   },
   {
-   "id": "au-visitor-no-further-stay-dec26",
-   "date": "2026-11-28",
-   "country": "AU",
-   "topic": "Rule change",
-   "kicker": "No switching",
-   "headline": "Australia visitor visas now carry a 'No Further Stay' condition",
-   "summary": "Under new regulations, visitor visa (subclass 600), ETA and eVisitor applications made on or after 28 November 2026 come with condition 8503. Holders generally cannot apply for a student, partner, skilled or other substantive visa while inside Australia unless the condition is waived, which is only granted in serious, unforeseen circumstances. Visas from applications lodged before that date follow the old rules, so their conditions vary.",
-   "tip": "If you plan to study, work or join a partner in Australia, apply for that visa from Nigeria instead of going on a visitor visa and hoping to switch, and check any existing visa's conditions on VEVO.",
-   "source": "AHC Lawyers / MinterEllison",
-   "url": "https://www.ahclawyers.com/news-articles/26/11/18/condition-8503-no-further-stay-becomes-mandatory-on-all-visitor-visas"
-  },
-  {
    "id": "us-eo-visa-screening-dec26",
    "date": "2026-12-09",
    "country": "US",
@@ -328,19 +352,6 @@
    "url": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked"
   },
   {
-   "id": "us-birth-tourism-warning-dec26",
-   "date": "2026-11-30",
-   "country": "US",
-   "topic": "Visa warning",
-   "kicker": "No born for there",
-   "headline": "US Mission warns Nigerians: travelling to give birth can cost your visa",
-   "summary": "The US Mission in Nigeria warned on 30 November that using a visitor visa mainly to give birth so a child gets US citizenship is an abuse of the visa system. It said this can lead to visa refusal, cancellation of an existing visa or being turned back at the airport, under an August 2026 executive order. The State Department says it has already revoked more than 6,000 visas worldwide linked to birth tourism.",
-   "tip": "Use a US visa only for the purpose you stated at your interview, and if you are pregnant, carry proof of your real travel purpose and of how any medical care would be paid for.",
-   "source": "Legit.ng / US Mission Nigeria",
-   "url": "https://www.legit.ng/world/us/1744046-us-revokes-6000-visas-major-crackdown-birth-tourism/",
-   "embed": "https://x.com/USinNigeria/status/2127356973880603107"
-  },
-  {
    "id": "uk-ofs-intl-drop-15pc-dec26",
    "date": "2026-12-03",
    "country": "UK",
@@ -351,18 +362,6 @@
    "tip": "Before you pay a UK deposit, ask the university about its student protection plan and what happens to your fees and visa if your course is cut, and get the answer in writing.",
    "source": "Office for Students",
    "url": "https://www.officeforstudents.org.uk/news-blog-and-events/press-and-media/institutions-should-take-a-much-more-conservative-approach-to-financial-planning-ofs/"
-  },
-  {
-   "id": "nz-smc-priority-change-dec26",
-   "date": "2026-11-30",
-   "country": "NZ",
-   "topic": "Rule change",
-   "kicker": "Queue shake-up",
-   "headline": "New Zealand drops fast-track for some skilled migrant residence applicants",
-   "summary": "From 30 November, Immigration New Zealand no longer fast-tracks Skilled Migrant Category residence applications just because the applicant can claim the full six points without any work experience, for example from a doctorate or very high pay. Applicants working in, or offered, a Green List Tier 1 job still go to the front of the queue. INZ can also now group similar applications, such as those for the same occupation or employer, and process those groups first.",
-   "tip": "If you are in New Zealand and lodging a Skilled Migrant Category application, expect a longer wait unless your job is on Green List Tier 1, and keep your work visa valid while you wait.",
-   "source": "Immigration New Zealand",
-   "url": "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-39.pdf"
   },
   {
    "id": "uk-salary-list-ends-31dec-dec26",
