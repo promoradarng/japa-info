@@ -1,7 +1,5 @@
 (function(){
   var R={
-    "uk-lon":{amt:13761,cur:"£",name:"GBP",note:"£1,529 × 9 months"},
-    "uk-out":{amt:10539,cur:"£",name:"GBP",note:"£1,171 × 9 months"},
     "uk-lon-new":{amt:14130,cur:"£",name:"GBP",note:"£1,570 × 9 months"},
     "uk-out-new":{amt:10827,cur:"£",name:"GBP",note:"£1,203 × 9 months"},
     "ca":{amt:23448,cur:"CA$",name:"CAD",note:"Living costs only, tuition extra"},
