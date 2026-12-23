@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "stories": [
+  {
+   "id": "ca-saskatchewan-capped-intake-jan27-dec26",
+   "date": "2026-12-22",
+   "country": "CA",
+   "topic": "Timing",
+   "kicker": "First come, first served",
+   "headline": "Saskatchewan opens 2027 nominee slots for truck, shop and food workers 12 January",
+   "summary": "Saskatchewan's nominee programme will take its first 2027 employer applications for trucking, retail and accommodation jobs on 12 January, and for food services on 13 January. These sectors are capped, so places go in order of submission and some limits have filled on opening day before. Only employers can file, and only for staff they already employ whose work permits have six months or less left.",
+   "tip": "If you work in one of these sectors in Saskatchewan, ask your employer now to prepare a draft in the OASIS portal, because you get only 10 days to validate it after conditional approval.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/saskatchewan-immigration-sets-dates-for-first-capped-sector-intake-of-2027-1283849.html"
+  },
+  {
+   "id": "dk-work-permit-pay-2027-dec26",
+   "date": "2026-12-14",
+   "country": "EU",
+   "topic": "Rule change",
+   "kicker": "Denmark pay bar",
+   "headline": "Denmark raises work permit salary floor to DKK 571,000 from 1 January",
+   "summary": "Denmark's Pay Limit Scheme will require a yearly salary of DKK 571,000 in 2027, up from DKK 552,000, while the Supplementary Pay Limit rises to DKK 462,000 from DKK 446,000. Application fees fall slightly, to DKK 6,395 for the worker and DKK 2,805 for each family member. A new scheme with a lower DKK 333,000 floor also starts, but it is open only to selected nationalities, and the published list of 16 countries does not include Nigeria.",
+   "tip": "If you have a Danish job offer, check that the contract salary meets the 2027 figure and confirm the amounts on nyidanmark.dk before you pay the fee.",
+   "source": "KPMG Denmark",
+   "url": "https://kpmg.com/dk/en/insights/mobility/danish-immigration-updates-requirements-updates-2027.html"
+  },
+  {
+   "id": "ng-ecowas-id-card-travel-jan27-dec26",
+   "date": "2026-12-13",
+   "country": "NG",
+   "topic": "Rule change",
+   "kicker": "No passport? No wahala",
+   "headline": "ECOWAS biometric ID card valid for West Africa travel from 1 January",
+   "summary": "ECOWAS leaders meeting in Abuja on 13 December confirmed that member states must accept the bloc's biometric identity card at official air, land and sea borders from 1 January 2027. Nigeria is already issuing the card through the Nigeria Immigration Service, and it covers travel among the 12 member countries. It does not replace your passport for the UK, Europe, North America or anywhere else outside ECOWAS, and Mali, Niger and Burkina Faso have left the bloc.",
+   "tip": "The card is not your NIN slip, so apply on the Immigration Service's own portal, and still carry your passport in the first months while airlines and border posts adjust.",
+   "source": "Biometric Update",
+   "url": "https://www.biometricupdate.com/202612/ecowas-leaders-confirm-biometric-id-for-regional-travel-from-january-2027"
+  },
   {
    "id": "pt-citizenship-tests-income-jan27-dec26",
    "date": "2026-12-18",
@@ -60,18 +96,6 @@
    "tip": "Until the new system opens, keep applying through the Korean Embassy in Abuja as usual, and ignore anyone selling a 'Korea online visa' link before the government launches one.",
    "source": "Gulf News",
    "url": "https://gulfnews.com/world/asia/south-korea-travel-rules-2027-visa-changes-visa-free-entry-and-faster-airport-checks-1.500776284"
-  },
-  {
-   "id": "ca-study-permit-cap-2027-dec26",
-   "date": "2026-12-01",
-   "country": "CA",
-   "topic": "Students",
-   "kicker": "Canada cuts again",
-   "headline": "Canada caps 2027 study permit applications at 309,670, with fewer new arrivals",
-   "summary": "IRCC will accept up to 309,670 study permit applications that need a provincial attestation letter in 2027, with each province's share unchanged from 2026. The overall target drops to 403,000 permits, and only 150,000 of those are for new students arriving, down from 155,000. Master's and PhD students at public institutions stay outside the cap.",
-   "tip": "If you are applying for an undergraduate or college course, get your provincial attestation letter (PAL) from your school early, because each province's quota can run out.",
-   "source": "CIC News",
-   "url": "https://www.cicnews.com/2026/12/canada-sets-study-permit-cap-for-2027-1283086.html"
   },
   {
    "id": "fi-student-permit-rules-2027-dec26",
@@ -284,7 +308,7 @@
    "topic": "Rule change",
    "kicker": "Tighter checks",
    "headline": "Trump order widens what US consular officers check before granting visas",
-   "summary": "A new executive order signed on 9 December, titled Protecting Americans from Foreign Extremism, tells the State Department to make consular officers weigh extra conduct when deciding any visa, including support for trafficking, violence against women or officials, and benefit fraud. Immigrant visa applicants will also be screened for hostility towards the United States, and USCIS has been told to update its green card guidance. Implementing instructions had not been published by 11 December.",
+   "summary": "A new executive order signed on 9 December, titled Protecting Americans from Foreign Extremism, tells the State Department to make consular officers weigh extra conduct when deciding any visa, including support for trafficking, violence against women or officials, and benefit fraud. Immigrant visa applicants will also be screened for hostility towards the United States, and USCIS has been told to update its green card guidance. The State Department has since confirmed that F-1, M-1 and J-1 student and exchange visas are covered and that processing will take longer.",
    "tip": "Before any US visa interview, make sure your DS-160 answers match your social media and past records, and remove nothing in a way that looks like you are hiding something.",
    "source": "The White House",
    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/"
@@ -433,31 +457,6 @@
    "tip": "Apply for a Canada visitor visa at least four months before your travel date, and three months ahead for a study permit, and check IRCC's processing-times tool on the day you apply.",
    "source": "CIC News",
    "url": "https://www.cicnews.com/2026/12/temporary-residence-applicants-see-shorter-wait-times-ircc-data-shows-1283148.html"
-  },
-  {
-   "id": "ie-expired-irp-travel-dec26",
-   "date": "2026-12-01",
-   "country": "IE",
-   "topic": "Timing",
-   "kicker": "Christmas pass",
-   "headline": "Ireland lets residents travel on recently expired IRP cards until 31 January",
-   "summary": "Immigration Service Delivery says non-EEA residents whose Irish Residence Permit card has recently expired can use it to re-enter Ireland between 1 December 2026 and 31 January 2027, but only if they applied to renew before the card's expiry date. Travellers must carry the expired card, a printed Travel Confirmation Notice from the ISD website and proof of the renewal application showing its date and number. Anyone whose permission lapsed before they applied is not covered, and normal rules return on 1 February 2027.",
-   "tip": "If you are flying home to Nigeria for Christmas with an expired IRP card, download and print the official Travel Confirmation Notice, keep your renewal receipt with it, and check any transit country's own visa rules before you book.",
-   "source": "Immigration Service Delivery (Ireland)",
-   "url": "https://irishimmigration.ie/isd-announces-initiative-to-facilitate-customers-travelling-during-the-christmas-and-new-year-period"
-  },
-  {
-   "id": "de-abuja-visa-section-closed-dec26",
-   "date": "2026-12-01",
-   "country": "DE",
-   "topic": "Timing",
-   "kicker": "Abuja don lock",
-   "headline": "German Embassy Abuja visa section shut for December and January",
-   "summary": "The German Embassy in Abuja said in October that its visa section would stay closed through December 2026 and January 2027 because of construction work, and that closure has now begun. Visa applications and appointments normally handled in Abuja go to the German Consulate General in Lagos instead. No reopening date beyond January has been given.",
-   "tip": "If you live in the north and planned to apply for a German visa in Abuja, book a slot at the Lagos consulate now through the official channels and plan for the trip to Lagos.",
-   "source": "Legit.ng / German Mission in Nigeria",
-   "url": "https://www.legit.ng/nigeria/1737396-german-embassy-abuja-close-visa-section-2-months-nigerians-alternative/",
-   "embed": "https://x.com/GERinNigeria/status/2112904151650677247"
   },
   {
    "id": "uk-graduate-visa-2yr-deadline-dec26",
