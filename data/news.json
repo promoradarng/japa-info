@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "stories": [
+  {
+   "id": "ca-ontario-nominations-used-up-dec26",
+   "date": "2026-12-23",
+   "country": "CA",
+   "topic": "Timing",
+   "kicker": "2026 slots don finish",
+   "headline": "Ontario uses all 14,119 of its 2026 immigration nominations",
+   "summary": "Ontario's nominee programme has issued every one of its 14,119 nominations for 2026. It is still taking applications, and files not approved by the end of the year will count against the 2027 allocation, which has not been announced. The only active route is the Ontario Workforce Priority stream, which generally needs a full-time, permanent job offer in Ontario and an invitation from the pool.",
+   "tip": "If your Ontario application is still in process, check its status in the OINP e-Filing Portal and make sure your work permit will not expire while you wait.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/ontario-reaches-its-2026-oinp-allocation-issues-14119-nominations-1283875.html"
+  },
+  {
+   "id": "nl-student-funds-work-pay-2027-dec26",
+   "date": "2026-12-16",
+   "country": "EU",
+   "topic": "Rule change",
+   "kicker": "Holland money don rise",
+   "headline": "Netherlands sets 2027 student funds at €1,167.64 a month, raises work pay floors",
+   "summary": "The Dutch immigration service has published its 2027 amounts, which apply from 1 January. University students must show €1,167.64 for each month of study. Highly skilled migrants need gross monthly pay of €6,168 if aged 30 or over, €4,523 if younger, or €3,241 on the reduced rate that recent graduates can use, all without holiday pay. Application fees also go up by 3.6%.",
+   "tip": "Ask your university or employer whether your application will reach the IND before or after 1 January, because the amounts in force on the application date are the ones that count.",
+   "source": "IND (Dutch immigration service)",
+   "url": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known"
+  },
+  {
+   "id": "fr-anef-login-code-jan27-dec26",
+   "date": "2026-12-14",
+   "country": "FR",
+   "topic": "Rule change",
+   "kicker": "No code, no entry",
+   "headline": "France adds security code to residence permit portal from 4 January",
+   "summary": "From 4 January 2027, people using ANEF, France's online portal for residence permits, can log in with a one-time security code on top of their password. It becomes compulsory in early February. The code comes by email, where it lasts 15 minutes, or through an authentication app, and officials say ANEF will never ask for it by phone, SMS or messaging app.",
+   "tip": "Log in to ANEF now and check that you can still open the email address on your account, especially if your permit renewal is due soon.",
+   "source": "Préfecture de la Dordogne",
+   "url": "https://www.dordogne.gouv.fr/actualites/communique-de-presse/titres-de-sejour-la-connexion-votre-compte-anef-change-partir-du-4-janvier-2027"
+  },
   {
    "id": "ca-saskatchewan-capped-intake-jan27-dec26",
    "date": "2026-12-22",
@@ -423,18 +459,6 @@
    "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-immigration-salary-list"
   },
   {
-   "id": "ca-noc-2026-codes-dec26",
-   "date": "2026-12-02",
-   "country": "CA",
-   "topic": "Rule change",
-   "kicker": "Check your code",
-   "headline": "Canada's new 2026 job codes reshuffle 24 occupation groups",
-   "summary": "Canada has published NOC 2026, an update of the job classification used for Express Entry, provincial nominee programmes, spousal open work permits and employer work permits. Changes touch 24 occupation groups, moving titles such as UI designer, landscaper, health aide and early childhood educator assistant into different codes. IRCC and the provinces have not yet said when they will switch to the new codes, and CIC News reported the official comparison tables briefly went offline on 3 December.",
-   "tip": "If you are building an Express Entry or PNP profile, compare your actual duties with the NOC 2026 description for your job and watch for IRCC's switch-over date before you submit.",
-   "source": "CIC News",
-   "url": "https://www.cicnews.com/2026/12/canada-shuffles-official-classifications-impacting-24-sets-of-occupations-1283095.html"
-  },
-  {
    "id": "uk-earned-settlement-jan27-dec26",
    "date": "2026-12-04",
    "country": "UK",
@@ -445,18 +469,6 @@
    "tip": "If you are close to qualifying for ILR under the current five-year rules, check your exact eligibility date now and apply as soon as you qualify, because applications are judged under the rules in force when they are decided.",
    "source": "EIN / GOV.UK",
    "url": "https://www.ein.org.uk/news/lords-committee-seeks-greater-clarity-scale-and-impact-earned-settlement-changes"
-  },
-  {
-   "id": "ca-nigeria-processing-times-dec26",
-   "date": "2026-12-03",
-   "country": "CA",
-   "topic": "Timing",
-   "kicker": "Long queue",
-   "headline": "Canada visitor visas from Nigeria now take about 94 days",
-   "summary": "IRCC's processing estimates updated on 2 December show a Canada visitor visa applied for from Nigeria takes about 94 days, far longer than from India (34 days) or the Philippines (20 days). Study permits from Nigeria take about 11 weeks, down from 12, and work permits about 9 weeks, down from 10. These are estimates and individual files can take longer.",
-   "tip": "Apply for a Canada visitor visa at least four months before your travel date, and three months ahead for a study permit, and check IRCC's processing-times tool on the day you apply.",
-   "source": "CIC News",
-   "url": "https://www.cicnews.com/2026/12/temporary-residence-applicants-see-shorter-wait-times-ircc-data-shows-1283148.html"
   },
   {
    "id": "uk-graduate-visa-2yr-deadline-dec26",
@@ -470,18 +482,6 @@
    "source": "GOV.UK",
    "url": "https://www.gov.uk/graduate-visa",
    "lead": true
-  },
-  {
-   "id": "uk-expired-brp-31dec-dec26",
-   "date": "2026-12-01",
-   "country": "UK",
-   "topic": "Visa warning",
-   "kicker": "Old BRP expiring",
-   "headline": "Expired BRPs stop working for UKVI account access after 31 December",
-   "summary": "All UK Biometric Residence Permits have now expired and been replaced by eVisas. GOV.UK says an expired BRP can still be used only to create a UKVI account, view your eVisa, get a share code or apply to extend, and only for 24 months after its printed expiry date or until 31 December 2026, whichever comes first. Ahead of Christmas travel, the Home Office is also reminding residents that airlines can refuse boarding if the passport linked to their eVisa does not match the one they travel with.",
-   "tip": "If you still have not opened a UKVI account, do it with your old BRP before 31 December, and add any renewed passport to the account before you fly home for Christmas.",
-   "source": "GOV.UK / Vanguard",
-   "url": "https://www.gov.uk/biometric-residence-permits"
   }
  ]
 }
