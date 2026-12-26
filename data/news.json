@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "stories": [
+  {
+   "id": "kr-visa-numbers-wage-review-2027-dec26",
+   "date": "2026-12-23",
+   "country": "KR",
+   "topic": "Rule change",
+   "kicker": "Dem never decide",
+   "headline": "South Korea reviews 2027 visa numbers and work visa pay rules",
+   "summary": "South Korea's Justice Ministry held an immigration policy committee meeting on 23 December to discuss how many visas to issue in 2027 and how to reset the minimum pay for work visas. Members favoured pay floors set by industry instead of one uniform rule, phased in slowly, and a skilled worker (E-7-4) quota that matches real demand. Forecasts for student and tourist visas were also reviewed. Nothing is final yet: the ministry will publish the numbers after talks with other departments.",
+   "tip": "If you have a Korean job offer, ask the employer to confirm the salary meets the current visa minimum, and check again once the 2027 figures are published.",
+   "source": "News Korea",
+   "url": "https://www.newskorea.ne.kr/news/articleView.html?idxno=22468"
+  },
+  {
+   "id": "fi-permit-fees-1000-jan27-dec26",
+   "date": "2026-12-22",
+   "country": "EU",
+   "topic": "Rule change",
+   "kicker": "€1,000 to apply",
+   "headline": "Finland raises first residence permit fee to €1,000 from 1 January",
+   "summary": "Finland's Interior Ministry has issued new immigration fees that run from 1 January to 31 December 2027. An adult's first residence permit applied for online goes up from €750 to €1,000, and an online permanent residence application from €380 to €400. Increases on residence permits range from €20 to €350 depending on the type, so students and others should look up their own category. Paper applications will still cost more than online ones.",
+   "tip": "If your Finnish application is complete, submit and pay online before 31 December; otherwise check the 2027 price for your permit type on migri.fi before you budget.",
+   "source": "Finnish Government",
+   "url": "https://valtioneuvosto.fi/en/-/1410869/fees-charged-by-the-finnish-immigration-service-to-change-in-2027"
+  },
+  {
+   "id": "us-advance-parole-overstay-bar-dec26",
+   "date": "2026-12-18",
+   "country": "US",
+   "topic": "Rule change",
+   "kicker": "Travel fit block you",
+   "headline": "US: leaving on advance parole can now trigger 3 or 10-year bar",
+   "summary": "USCIS issued guidance on 18 December, effective immediately, covering people who built up more than 180 days of unlawful presence in one stay. If they leave the US on an advance parole or Temporary Protected Status travel document, that trip can now count as a departure that sets off the 3-year or 10-year bar. It follows an August ruling by the immigration appeals board that ended an older protection. The guidance covers green card and other requests already pending as well as new ones.",
+   "tip": "If you ever overstayed in the US and have a green card application pending, speak to a licensed immigration lawyer before booking any trip abroad, even with a travel document in hand.",
+   "source": "USCIS",
+   "url": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf"
+  },
   {
    "id": "ca-pnp-work-permit-no-aor-2027-dec26",
    "date": "2026-12-23",
@@ -171,18 +207,6 @@
    "url": "https://www.ukcisa.org.uk/news/student-update-changes-to-the-immigration-rules-december-2026/"
   },
   {
-   "id": "kr-online-visa-ai-review-2027-dec26",
-   "date": "2026-12-07",
-   "country": "KR",
-   "topic": "Rule change",
-   "kicker": "Korea goes online",
-   "headline": "South Korea plans online visa applications with AI review from late 2027",
-   "summary": "South Korea's government announced at a national tourism meeting on 7 December that it will start moving visa applications online in the second half of 2027, with artificial intelligence helping to review them. A new centre will combine e-visa checks and K-ETA processing, and e-visa access will widen to more applicant groups in the first half of 2027. The full list of nationalities and categories has not been published.",
-   "tip": "Until the new system opens, keep applying through the Korean Embassy in Abuja as usual, and ignore anyone selling a 'Korea online visa' link before the government launches one.",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/asia/south-korea-travel-rules-2027-visa-changes-visa-free-entry-and-faster-airport-checks-1.500776284"
-  },
-  {
    "id": "fi-student-permit-rules-2027-dec26",
    "date": "2026-12-16",
    "country": "EU",
@@ -241,18 +265,6 @@
    "tip": "If you already meet the current five-year rule in Ireland, apply for naturalisation now rather than waiting, because the longer period would start as soon as the bill is signed into law.",
    "source": "RTÉ",
    "url": "https://rte.ie/news/2026/1215/1602953-citizenship-legislation"
-  },
-  {
-   "id": "de-blue-card-salary-2027-dec26",
-   "date": "2026-12-07",
-   "country": "DE",
-   "topic": "Rule change",
-   "kicker": "Salary bar up",
-   "headline": "Germany raises EU Blue Card minimum salary to €53,100 from January",
-   "summary": "Germany's EU Blue Card salary floor rises on 1 January 2027 from €50,700 to €53,100 a year, because it is tied to the national pension contribution ceiling, which is going up. The lower bar for shortage jobs and for people who qualified in the last three years rises from €45,934.20 to €48,108.60. The new figures apply to decisions made from 1 January, so a contract that met the 2026 level may fall short if the visa is decided in January.",
-   "tip": "If your German job offer sits close to the old threshold, ask your employer to raise the gross salary to at least the 2027 figure before your visa decision.",
-   "source": "BAL",
-   "url": "https://www.bal.com/immigration-news/germany-updated-eu-blue-card-salary-thresholds-effective-jan-1-2027/"
   },
   {
    "id": "uk-mps-quiz-refusals-dec26",
@@ -409,18 +421,6 @@
    "tip": "Nigeria is not affected, but if you plan a UK visit, apply early and keep a clean travel history; visit visa rules can now change country by country with little notice.",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees"
-  },
-  {
-   "id": "au-bridging-visa-reform-dec26",
-   "date": "2026-12-05",
-   "country": "AU",
-   "topic": "Rule change",
-   "kicker": "Loophole closed",
-   "headline": "Australia bars bridging visas for people waiting on offshore-only visas",
-   "summary": "New Home Affairs regulations in force from 5 December stop Bridging Visa A, B and C applications being valid when the main visa you are waiting for can only be granted outside Australia. What counts is the date the bridging visa application is lodged, so people with older pending applications are also caught. Existing bridging visas are not cancelled.",
-   "tip": "If you are in Australia and have applied for a visa that must be granted offshore, check your current visa end date now and plan to leave in time; do not count on a new bridging visa.",
-   "source": "Federal Register of Legislation",
-   "url": "https://www.legislation.gov.au/F2026L01690"
   },
   {
    "id": "uk-hc791-settlement-tsl-dec26",
