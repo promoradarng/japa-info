@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "stories": [
+  {
+   "id": "ca-quebec-work-permit-extension-2027-dec26",
+   "date": "2026-12-23",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "Quebec adds time",
+   "headline": "Canada extends Quebec work permit measure to end of 2027",
+   "summary": "IRCC has moved the end date of a special Quebec work permit measure from 31 December 2026 to 31 December 2027. Workers invited under Quebec's skilled worker programme (PSTQ) who have filed for permanent selection can get up to 12 more months with the same employer. A spouse or partner named in that application may get an open work permit. Some people whose permits expired on or after 13 March 2026 can still qualify.",
+   "tip": "If you have a PSTQ invitation, ask your current Quebec employer for a new job offer and check the IRCC instructions page before your permit runs out.",
+   "source": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-extends-temporary-measure-support-workers-employers-quebec.html"
+  },
+  {
+   "id": "ca-saskatchewan-5500-nominations-2027-dec26",
+   "date": "2026-12-22",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "More slots dey",
+   "headline": "Saskatchewan gets 5,500 nominee places for 2027, half for priority sectors",
+   "summary": "Saskatchewan's nominee programme starts 2027 with 5,500 places, up from 4,761 at the start of 2026. At least half go to priority sectors: health care, agriculture, skilled trades, mining, manufacturing, energy and technology. Employers in those sectors can put forward workers all year, including people still overseas. Another 750 places are set aside for graduates of Saskatchewan schools whose courses lead to priority-sector work.",
+   "tip": "If you work in health care, trades or tech, look for a Saskatchewan employer willing to support a nomination, and never pay anyone for a job offer.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/saskatchewan-unveils-increased-nomination-allocation-for-2027-1283923.html"
+  },
+  {
+   "id": "ca-quebec-immigration-fees-jan27-dec26",
+   "date": "2026-12-21",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "Pay before January",
+   "headline": "Quebec raises student, worker and credential check fees from 1 January",
+   "summary": "Quebec's own immigration charges go up by 3.15% on 1 January 2027. The student fee moves from CAD 135 to CAD 139, the temporary worker fee from CAD 233 to CAD 240, and skilled worker selection from CAD 940 to CAD 970. The biggest jump is the assessment of studies done outside Quebec, which rises from CAD 141 to CAD 192. These are provincial fees, separate from what you pay the federal government.",
+   "tip": "If your Quebec application or credential assessment is ready, submit and pay by 31 December, and confirm the amount on Quebec.ca first.",
+   "source": "Nationwide Visas",
+   "url": "https://www.nationwidevisas.com/news/quebec-updates-work-permit-rules-and-immigration-fees-effective-2027/"
+  },
+  {
+   "id": "fr-blue-card-it-3-years-dec26",
+   "date": "2026-12-19",
+   "country": "FR",
+   "topic": "Rule change",
+   "kicker": "Tech people, look",
+   "headline": "France opens EU Blue Card to some IT workers with three years' experience",
+   "summary": "An order published in France's official journal on 19 December lets people in six IT and telecoms job groups qualify for the EU Blue Card with three years of relevant experience gained in the last seven years, instead of the usual five. The groups include systems administrators, network experts, IT managers and telecoms engineers, but software developer job codes are not on the list. You still need a skilled job of at least six months paying €59,373 or more a year before tax.",
+   "tip": "Collect reference letters and payslips proving three years of work in the last seven, and ask the French employer which official ROME job code your role falls under.",
+   "source": "Kohen Avocats",
+   "url": "https://kohenavocats.com/carte-bleue-europeenne-sans-diplome-trois-ans-experience-metiers-informatique/"
+  },
   {
    "id": "kr-visa-numbers-wage-review-2027-dec26",
    "date": "2026-12-23",
@@ -351,18 +399,6 @@
    "url": "https://thepienews.com/ft-probe-finds-uk-home-office-has-changed-visa-criteria-but-wont-tell-unis-the-details/"
   },
   {
-   "id": "jp-arrival-card-obey-law-jan27-dec26",
-   "date": "2026-12-08",
-   "country": "JP",
-   "topic": "Rule change",
-   "kicker": "Answer am well",
-   "headline": "Japan arrival card to ask visitors if they will obey Japanese law",
-   "summary": "From January 2027, Japan plans to add a new question to its paper arrival card and the Visit Japan Web online form asking foreign travellers whether they intend to comply with Japanese laws and regulations. It applies to tourists and new arrivals, and foreign residents coming back on a re-entry permit will see it on the re-entry card. Ticking 'No' stops the online form and is expected to lead to questioning and likely refusal of entry, while lying on the card can bring penalties.",
-   "tip": "If you travel to Japan from January, fill in Visit Japan Web before you fly, read each question carefully and tick the right box on each one, because a careless 'No' on the new law question can get you held at the airport.",
-   "source": "Time Out Tokyo",
-   "url": "https://www.timeout.com/tokyo/news/do-you-intend-to-comply-with-japanese-laws-and-regulations-120826"
-  },
-  {
    "id": "us-uscis-address-10-days-jan27-dec26",
    "date": "2026-12-09",
    "country": "US",
@@ -385,18 +421,6 @@
    "tip": "If you are sponsoring a spouse or child to the UK, make sure payslips, bank statements and tax records all match, and avoid sudden pay rises or cash deposits just before you apply.",
    "source": "Free Movement / GOV.UK",
    "url": "https://freemovement.org.uk/statement-of-changes-hc-791-earned-settlement/"
-  },
-  {
-   "id": "ca-cec-draw-550-dec26",
-   "date": "2026-12-09",
-   "country": "CA",
-   "topic": "Timing",
-   "kicker": "Big CEC draw",
-   "headline": "Canada invites 6,000 Canadian Experience Class candidates at score 550",
-   "summary": "IRCC held a Canadian Experience Class round on 9 December that invited 6,000 Express Entry candidates to apply for permanent residence, with a minimum score of 550. It came just two days after another CEC-only round, and CIC News puts 2026 invitations across all draw types at about 164,725. The CEC is only open to people who already have skilled work experience inside Canada.",
-   "tip": "If you are working in Canada on a work permit, keep your Express Entry profile updated with every new month of Canadian experience and fresh language results, because CEC rounds are now coming in quick succession.",
-   "source": "CIC News / IRCC",
-   "url": "https://www.cicnews.com/2026/12/ircc-invites-6000-canadian-experience-class-candidates-to-apply-for-permanent-residence-1283291.html"
   },
   {
    "id": "us-eo-visa-screening-dec26",
@@ -445,31 +469,6 @@
    "tip": "If your US immigrant (green card) visa was refused under the 75-country pause, watch your email and the CEAC status page for contact from the consulate and keep your documents and medicals up to date.",
    "source": "Envoy Global / Newsweek",
    "url": "https://www.envoyglobal.com/news-alert/us-court-orders-state-department-to-reprocess-immigrant-visa-applications-affected-by-75-country-visa-suspension/"
-  },
-  {
-   "id": "us-overstay-extension-warning-dec26",
-   "date": "2026-12-08",
-   "country": "US",
-   "topic": "Visa warning",
-   "kicker": "No overstay o",
-   "headline": "US Mission: ask USCIS for more time before your visa stay ends",
-   "summary": "The US Mission in Nigeria warned on 8 December that overstaying in America is not just a personal problem, because it can hurt the travel chances of other Nigerians. It said emergencies do not cancel the duty to obey visa terms. Anyone who genuinely needs to stay longer must file an extension request with US Citizenship and Immigration Services before their authorised stay runs out, not after.",
-   "tip": "Check the date on your I-94 record (not just the visa stamp) and, if you truly need more time, file your extension with USCIS well before that date and keep the receipt.",
-   "source": "Legit.ng / US Mission Nigeria",
-   "url": "https://www.legit.ng/world/us/1745581-us-embassy-explains-how-nigerians-apply-visa-extension/",
-   "embed": "https://x.com/USinNigeria/status/2130306403503935947"
-  },
-  {
-   "id": "uk-salary-list-ends-31dec-dec26",
-   "date": "2026-12-06",
-   "country": "UK",
-   "topic": "Timing",
-   "kicker": "Last call",
-   "headline": "UK Immigration Salary List discount ends for sponsorships after 31 December",
-   "summary": "Under the Home Office's Immigration Rules appendix, almost every job on the Immigration Salary List drops off for certificates of sponsorship issued on or after 1 January 2027; only care worker and senior care worker codes run on to July 2028. While a job is on the list, a Skilled Worker can be paid from £33,400 instead of the usual £41,700 floor and pays lower visa fees. The interim Temporary Shortage List for medium-skilled jobs ends on the same date, and the government has not yet confirmed what will replace it.",
-   "tip": "If a UK employer has offered you a job on the Immigration Salary List, ask them to assign your certificate of sponsorship before 1 January 2027, then apply within its validity.",
-   "source": "GOV.UK (Home Office)",
-   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-immigration-salary-list"
   },
   {
    "id": "uk-graduate-visa-2yr-deadline-dec26",
