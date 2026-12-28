@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "stories": [
+  {
+   "id": "hu-stipendium-hungaricum-2027-dec26",
+   "date": "2026-12-26",
+   "country": "EU",
+   "topic": "Students",
+   "kicker": "Two deadlines dey",
+   "headline": "Hungary scholarship: Nigerian papers due 28 December, portal closes 15 January",
+   "summary": "Hungary's 2027/28 Stipendium Hungaricum scholarship is open to Nigerians for bachelor's, master's and PhD study. The Hungarian Embassy in Abuja says there are two steps: photocopies must reach Nigeria's Department of Scholarship Awards (DSA, the former Federal Scholarship Board) by 28 December 2026, and the online form must be submitted by 2pm on 15 January 2027. The DSA nominates eligible applicants on a first-come, first-served basis, and nobody moves forward without a nomination.",
+   "tip": "Contact the DSA straight away to confirm how to hand in your papers, submit only one online application, and make sure it is submitted, not just saved.",
+   "source": "Embassy of Hungary, Abuja",
+   "url": "https://abuja.mfa.gov.hu/en/articles/stipendium-hungaricum-scholarship-20272028-applications-open-until-15-january-2027"
+  },
+  {
+   "id": "ie-seasonal-permits-300-2027-dec26",
+   "date": "2026-12-26",
+   "country": "IE",
+   "topic": "Rule change",
+   "kicker": "Read before you pay",
+   "headline": "Ireland's 300 farm permits for 2027 come with a nationality limit",
+   "summary": "Ireland will take seasonal permit applications from 1 January 2027 for up to 300 horticulture workers, but only from a maximum of six approved employers. The department's guidance says those employers must recruit from its established partner countries, and it does not name them there, so Nigerians should not assume they qualify. Jobs last three to seven months between April and November, pay is set at €32,691 a year pro rata, and workers must then leave Ireland for at least five months.",
+   "tip": "Do not pay anyone promising you one of these permits; email info@enterprise.gov.ie first to ask whether Nigerians are eligible.",
+   "source": "Legit.ng",
+   "url": "https://www.legit.ng/world/1748726-ireland-opens-seasonal-work-permits-300-foreign-workers-sets-salary-requirements/"
+  },
+  {
+   "id": "ca-2026-pal-expires-31dec-dec26",
+   "date": "2026-12-21",
+   "country": "CA",
+   "topic": "Timing",
+   "kicker": "PAL go expire",
+   "headline": "Canada: 2026 attestation letters stop working after 31 December",
+   "summary": "IRCC's guidance, updated on 21 December, says a provincial attestation letter (PAL/TAL) issued for the 2026 cap year is valid only until 31 December 2026, or earlier if the letter says so. A letter from an earlier cap year cannot be used for a new study permit application, so anyone applying in 2027 needs a fresh one. Master's and PhD students at public institutions do not need a PAL, and Quebec uses its own certificate with separate rules.",
+   "tip": "If your 2026 PAL and other documents are ready, submit your study permit application before 31 December; if not, ask your school now for a 2027 letter.",
+   "source": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html"
+  },
   {
    "id": "ca-quebec-work-permit-extension-2027-dec26",
    "date": "2026-12-23",
@@ -399,18 +435,6 @@
    "url": "https://thepienews.com/ft-probe-finds-uk-home-office-has-changed-visa-criteria-but-wont-tell-unis-the-details/"
   },
   {
-   "id": "us-uscis-address-10-days-jan27-dec26",
-   "date": "2026-12-09",
-   "country": "US",
-   "topic": "Rule change",
-   "kicker": "Update am fast",
-   "headline": "USCIS: report every address change within 10 days or risk deportation",
-   "summary": "New USCIS policy guidance published on 9 December, taking effect on 8 January 2027, says non-citizens in the US for 30 days or more must tell USCIS directly of any move within 10 days, even with no pending application. Telling the post office or another agency will no longer count, and USCIS will not forward returned mail. Failing to report is a misdemeanour that can carry a fine of up to $5,000 and can make a person deportable.",
-   "tip": "If you are in the US on any visa or status, update your address in your USCIS online account within 10 days of every move and keep a copy of the confirmation.",
-   "source": "USCIS",
-   "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/435b6e7"
-  },
-  {
    "id": "uk-family-income-genuine-jan27-dec26",
    "date": "2026-12-10",
    "country": "UK",
@@ -421,18 +445,6 @@
    "tip": "If you are sponsoring a spouse or child to the UK, make sure payslips, bank statements and tax records all match, and avoid sudden pay rises or cash deposits just before you apply.",
    "source": "Free Movement / GOV.UK",
    "url": "https://freemovement.org.uk/statement-of-changes-hc-791-earned-settlement/"
-  },
-  {
-   "id": "us-eo-visa-screening-dec26",
-   "date": "2026-12-09",
-   "country": "US",
-   "topic": "Rule change",
-   "kicker": "Tighter checks",
-   "headline": "Trump order widens what US consular officers check before granting visas",
-   "summary": "A new executive order signed on 9 December, titled Protecting Americans from Foreign Extremism, tells the State Department to make consular officers weigh extra conduct when deciding any visa, including support for trafficking, violence against women or officials, and benefit fraud. Immigrant visa applicants will also be screened for hostility towards the United States, and USCIS has been told to update its green card guidance. The State Department has since confirmed that F-1, M-1 and J-1 student and exchange visas are covered and that processing will take longer.",
-   "tip": "Before any US visa interview, make sure your DS-160 answers match your social media and past records, and remove nothing in a way that looks like you are hiding something.",
-   "source": "The White House",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/"
   },
   {
    "id": "uk-eritrea-visitor-ban-dec26",
@@ -457,18 +469,6 @@
    "tip": "If you are near five years on a Skilled Worker visa, apply for settlement before 27 January 2027 if you qualify; if you have a UK job offer on the salary list, ask the employer to assign your certificate of sponsorship before 1 January.",
    "source": "GOV.UK (HC 791)",
    "url": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
-  },
-  {
-   "id": "us-75-country-visa-review-mar27-dec26",
-   "date": "2026-12-09",
-   "country": "US",
-   "topic": "Visa denial",
-   "kicker": "Second chance",
-   "headline": "US judge orders refused immigrant visas from 75 countries rechecked by March",
-   "summary": "A federal judge in New York ordered the State Department on 9 December to finish reconsidering, by 19 March 2027, immigrant visa applications refused only because of the January 2026 pause on 75 countries, which included Nigeria. Government figures showed about 44,000 affected applications, with only around 6,100 reviewed so far. The order does not guarantee approval, and the government's appeal of the original ruling is still going on.",
-   "tip": "If your US immigrant (green card) visa was refused under the 75-country pause, watch your email and the CEAC status page for contact from the consulate and keep your documents and medicals up to date.",
-   "source": "Envoy Global / Newsweek",
-   "url": "https://www.envoyglobal.com/news-alert/us-court-orders-state-department-to-reprocess-immigrant-visa-applications-affected-by-75-country-visa-suspension/"
   },
   {
    "id": "uk-graduate-visa-2yr-deadline-dec26",
