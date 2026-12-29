@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "stories": [
+  {
+   "id": "ca-quebec-low-wage-freeze-2027-dec26",
+   "date": "2026-12-23",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "Montreal door still shut",
+   "headline": "Quebec keeps low-wage work permit freeze in Montreal and Laval through 2027",
+   "summary": "Quebec has extended to 31 December 2027 its freeze on many employer applications (LMIAs) to hire foreign workers in Montreal and Laval for jobs paying under $36 an hour. The freeze was due to end this month. Farming, construction, food and drink manufacturing, primary and secondary schools, health care, social services and childcare are still exempt.",
+   "tip": "If someone offers you a Montreal or Laval job below $36 an hour, ask the employer which exemption applies before you plan around it, and never pay for a job offer or an LMIA.",
+   "source": "Gouvernement du Québec",
+   "url": "https://www.quebec.ca/nouvelles/actualites/details/peq-ptet-precisions-traitement-demandes-mesures-en-vigueur-73645"
+  },
+  {
+   "id": "ca-manitoba-bridge-permit-portal-dec26",
+   "date": "2026-12-21",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "Manitoba portal don open",
+   "headline": "Manitoba opens portal for two-year open work permit support letters",
+   "summary": "Workers who got a Manitoba support letter in 2024 or 2025 can now ask online for a new one, which lets them apply to IRCC for a Manitoba-only open work permit of up to two years. Their permit must have expired or be within 60 days of expiring, and they need a full-time Manitoba job of at least 30 hours a week and an active provincial nominee profile. The province can issue up to 2,700 letters, and the route is not open to new candidates.",
+   "tip": "If you qualify, request your letter now, because you still have to file the work permit application with IRCC by 31 December 2027 and a letter does not guarantee nomination.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/eligible-manitoba-workers-can-now-request-letters-of-support-for-open-work-permits-1283867.html"
+  },
+  {
+   "id": "us-mission-new-year-closure-dec26",
+   "date": "2026-12-21",
+   "country": "US",
+   "topic": "Timing",
+   "kicker": "Embassy dey close",
+   "headline": "US Embassy Abuja and Lagos consulate pause routine services 30 December to 1 January",
+   "summary": "The US Mission says its Abuja embassy and Lagos consulate will not offer routine consular services from 30 December 2026 to 1 January 2027. Lagos is open for routine services on 29 December, between this break and the Christmas one. The Mission says it will contact people whose routine appointments, such as passport and notarial ones, need new dates, and emergency help for US citizens continues.",
+   "tip": "If you have an appointment around these dates, check your email and your booking before you travel to Lagos or Abuja.",
+   "source": "US Mission Nigeria",
+   "url": "https://ng.usembassy.gov/routine-message-u-s-mission-nigeria-holiday-hours-update/"
+  },
   {
    "id": "hu-stipendium-hungaricum-2027-dec26",
    "date": "2026-12-26",
@@ -9,7 +45,7 @@
    "kicker": "Two deadlines dey",
    "headline": "Hungary scholarship: Nigerian papers due 28 December, portal closes 15 January",
    "summary": "Hungary's 2027/28 Stipendium Hungaricum scholarship is open to Nigerians for bachelor's, master's and PhD study. The Hungarian Embassy in Abuja says there are two steps: photocopies must reach Nigeria's Department of Scholarship Awards (DSA, the former Federal Scholarship Board) by 28 December 2026, and the online form must be submitted by 2pm on 15 January 2027. The DSA nominates eligible applicants on a first-come, first-served basis, and nobody moves forward without a nomination.",
-   "tip": "Contact the DSA straight away to confirm how to hand in your papers, submit only one online application, and make sure it is submitted, not just saved.",
+   "tip": "The 28 December date for papers has now passed, so contact the DSA straight away to ask whether it will still accept yours, and make sure your online application is submitted, not just saved, by 15 January.",
    "source": "Embassy of Hungary, Abuja",
    "url": "https://abuja.mfa.gov.hu/en/articles/stipendium-hungaricum-scholarship-20272028-applications-open-until-15-january-2027"
   },
@@ -279,18 +315,6 @@
    "url": "https://businessday.ng/news-2/article/uk-outlines-financial-requirements-for-nigerians-seeking-student-visas/"
   },
   {
-   "id": "uk-govt-scholarship-sponsor-jan27-dec26",
-   "date": "2026-12-10",
-   "country": "UK",
-   "topic": "Students",
-   "kicker": "Scholarship gist",
-   "headline": "UK lets government-backed scholarship bodies sponsor student visas from 4 January",
-   "summary": "From 4 January 2027, a national government can count as an official financial sponsor for UK Student visas even when the money is paid by a separate body it set up or authorised to hand out study funding. Before now, funding had to come more directly from the government itself. The change was in the Home Office rules published on 10 December.",
-   "tip": "If a Federal Government scholarship agency is paying your fees, ask it for an official sponsor letter saying it was set up or authorised by the government, and check your CAS shows the sponsorship.",
-   "source": "UKCISA",
-   "url": "https://www.ukcisa.org.uk/news/student-update-changes-to-the-immigration-rules-december-2026/"
-  },
-  {
    "id": "fi-student-permit-rules-2027-dec26",
    "date": "2026-12-16",
    "country": "EU",
@@ -387,18 +411,6 @@
    "url": "https://legit.ng/world/1747013-japan-reopens-work-visa-applications-foreigners-1-occupation-april-2027"
   },
   {
-   "id": "uk-transit-without-visa-jan27-dec26",
-   "date": "2026-12-10",
-   "country": "UK",
-   "topic": "Rule change",
-   "kicker": "Transit sorted",
-   "headline": "UK writes visa-free transit back into its rules from 4 January",
-   "summary": "The Home Office's December rule changes put the Transit Without Visa scheme back into the Immigration Rules from 4 January 2027, after it was removed by mistake in March and kept running only as a concession in guidance. Visa nationals such as Nigerians can pass through a UK airport landside without a UK visa if they hold a qualifying document, such as a valid US, Canadian, Australian or New Zealand visa, an EEA or Swiss residence permit, or a valid Irish biometric visa. They must fly in and out, have a confirmed onward booking, and leave by 23:59 the day after arriving.",
-   "tip": "If you are connecting through London, carry the physical visa or residence card that qualifies you (printed e-visas are not accepted) and your onward ticket, or apply for a UK transit visa if you don't hold one.",
-   "source": "GOV.UK (HC 791 explanatory memorandum)",
-   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
-  },
-  {
    "id": "us-h1b-wage-levels-feb27-dec26",
    "date": "2026-12-11",
    "country": "US",
@@ -445,18 +457,6 @@
    "tip": "If you are sponsoring a spouse or child to the UK, make sure payslips, bank statements and tax records all match, and avoid sudden pay rises or cash deposits just before you apply.",
    "source": "Free Movement / GOV.UK",
    "url": "https://freemovement.org.uk/statement-of-changes-hc-791-earned-settlement/"
-  },
-  {
-   "id": "uk-eritrea-visitor-ban-dec26",
-   "date": "2026-12-10",
-   "country": "UK",
-   "topic": "Rule change",
-   "kicker": "First blanket ban",
-   "headline": "UK stops all visitor visas for Eritreans over migrant returns row",
-   "summary": "From 10 December the Home Office stopped granting UK visit visas to Eritrean nationals, the first time Britain has barred visitors from a whole country. It says Eritrea has refused enforced returns since March; work, study and family visas are not affected. Ministers called it a message to other countries that do not cooperate on returns, after earlier threats pushed Angola, Namibia and DR Congo into deals.",
-   "tip": "Nigeria is not affected, but if you plan a UK visit, apply early and keep a clean travel history; visit visa rules can now change country by country with little notice.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees"
   },
   {
    "id": "uk-hc791-settlement-tsl-dec26",
