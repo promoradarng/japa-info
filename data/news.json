@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "stories": [
+  {
+   "id": "ie-permit-pay-rise-postponed-jan27-dec26",
+   "date": "2026-12-29",
+   "country": "IE",
+   "topic": "Rule change",
+   "kicker": "Small breathing space",
+   "headline": "Ireland's work permit salary thresholds won't go up in January after all",
+   "summary": "Ireland had planned to raise the minimum pay needed for employment permits in January 2027, but that will not happen yet. Junior enterprise minister Alan Dillon told the Dáil in a written answer on 9 December, reported by Legit.ng on 29 December, that officials are still finishing a review. For now the 2026 levels stay: €36,605 a year for a General Employment Permit and €40,904 for a Critical Skills permit with a relevant degree. No new date or figure has been given.",
+   "tip": "If your Irish job offer meets today's pay level, ask your employer to file the permit application soon, because the increase is delayed, not cancelled.",
+   "source": "Legit.ng",
+   "url": "https://www.legit.ng/world/1749200-ireland-postpones-planned-2027-salary-increase-foreign-workers-explains-reason/"
+  },
+  {
+   "id": "ca-pei-employer-registration-jan27-dec26",
+   "date": "2026-12-28",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "Check your oga",
+   "headline": "Prince Edward Island employers must register before hiring foreign workers",
+   "summary": "Most employers in Canada's Prince Edward Island who recruit or employ foreign nationals will have to register with the province. Registration opens on 31 January 2027, with a grace period until 1 April, and registered businesses will appear on a public list. Penalties include $5,000 for violations such as charging workers recruitment fees or holding their passports. Registration does not replace federal steps such as an LMIA.",
+   "tip": "From February, look for the employer's name on the province's public registry before you accept a PEI job offer, and walk away if anyone asks you to pay for the job.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/prince-edward-island-announces-stricter-rules-for-employers-of-foreign-workers-1283983.html"
+  },
+  {
+   "id": "ie-ilep-extended-mar27-dec26",
+   "date": "2026-12-18",
+   "country": "IE",
+   "topic": "Students",
+   "kicker": "Check your school",
+   "headline": "Ireland keeps old approved-course list for some schools until 31 March",
+   "summary": "Ireland's immigration service has extended its Interim List of Eligible Programmes (ILEP) to 31 March 2027. The list, which shows courses that can recruit non-EEA students, was due to end on 31 December 2026. The extension only covers schools still waiting for a decision on the new TrustEd Ireland quality mark, because those decisions are running late.",
+   "tip": "Before you pay any Irish school, confirm it has the TrustEd Ireland mark or is still on the ILEP while its application is pending.",
+   "source": "Immigration Service Delivery, Ireland",
+   "url": "https://www.irishimmigration.ie/category/updates-and-announcements/"
+  },
   {
    "id": "ca-quebec-low-wage-freeze-2027-dec26",
    "date": "2026-12-23",
@@ -411,18 +447,6 @@
    "url": "https://legit.ng/world/1747013-japan-reopens-work-visa-applications-foreigners-1-occupation-april-2027"
   },
   {
-   "id": "us-h1b-wage-levels-feb27-dec26",
-   "date": "2026-12-11",
-   "country": "US",
-   "topic": "Rule change",
-   "kicker": "Pay bar don rise",
-   "headline": "US raises minimum pay for H-1B and green card job offers from February",
-   "summary": "The US Department of Labor published a final rule on 11 December that sharply raises the prevailing wage levels employers must pay for H-1B, E-3 and PERM green card jobs. The entry-level wage moves from the 17th to the 34th percentile of local pay for the job, and the top level from the 67th to the 88th. It applies to wage requests and labour applications filed from 9 February 2027, including the next H-1B lottery season, though law firms expect court challenges.",
-   "tip": "If a US employer is sponsoring you, ask them whether they can file your prevailing wage or labour application before 9 February 2027, and check that your offered salary will still meet the new level.",
-   "source": "Mayer Brown",
-   "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/dol-final-rule-raises-h-1b-h-1b1-e-3-and-perm-prevailing-wage-levels"
-  },
-  {
    "id": "ie-study-refusals-44pc-dec26",
    "date": "2026-12-15",
    "country": "IE",
@@ -445,30 +469,6 @@
    "tip": "If you are applying for a January UK intake, expect closer checks: make sure your funds, study history and reasons for the course are consistent across your CAS, bank statements and any credibility interview.",
    "source": "The PIE News / Financial Times",
    "url": "https://thepienews.com/ft-probe-finds-uk-home-office-has-changed-visa-criteria-but-wont-tell-unis-the-details/"
-  },
-  {
-   "id": "uk-family-income-genuine-jan27-dec26",
-   "date": "2026-12-10",
-   "country": "UK",
-   "topic": "Rule change",
-   "kicker": "No pad am",
-   "headline": "UK family visas to get stricter checks on sponsors' income from January",
-   "summary": "From 4 January 2027, the UK will add a new test to every spouse, partner and child visa financial requirement under HC 791: caseworkers must be satisfied the job or income relied on is real and has not been manipulated or artificially inflated. There is no transitional protection, so applications decided after that date face the test. The income threshold itself is not changing.",
-   "tip": "If you are sponsoring a spouse or child to the UK, make sure payslips, bank statements and tax records all match, and avoid sudden pay rises or cash deposits just before you apply.",
-   "source": "Free Movement / GOV.UK",
-   "url": "https://freemovement.org.uk/statement-of-changes-hc-791-earned-settlement/"
-  },
-  {
-   "id": "uk-hc791-settlement-tsl-dec26",
-   "date": "2026-12-10",
-   "country": "UK",
-   "topic": "Rule change",
-   "kicker": "New rules land",
-   "headline": "UK lays 10-year settlement law and new shortage list from January",
-   "summary": "The Home Office laid Statement of Changes HC 791 before Parliament on 10 December. From 27 January 2027 most Skilled Workers will need 10 years in the UK before indefinite leave to remain, while care, health and education workers earning at least £25,000, and people earning £50,271 or more, can still qualify after five years. From 1 January 2027 the Immigration Salary List is scrapped and a new Temporary Shortage List of 28 mostly trade and technician jobs takes over, though sponsorships issued before 1 January are judged under the old rules.",
-   "tip": "If you are near five years on a Skilled Worker visa, apply for settlement before 27 January 2027 if you qualify; if you have a UK job offer on the salary list, ask the employer to assign your certificate of sponsorship before 1 January.",
-   "source": "GOV.UK (HC 791)",
-   "url": "https://www.gov.uk/government/collections/immigration-rules-statement-of-changes"
   },
   {
    "id": "uk-graduate-visa-2yr-deadline-dec26",
