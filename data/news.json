@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "stories": [
+  {
+   "id": "kr-graduate-e7-route-2027-dec26",
+   "date": "2026-12-30",
+   "country": "KR",
+   "topic": "Students",
+   "kicker": "Study, then work",
+   "headline": "South Korea plans skilled work visa route for foreign science graduates",
+   "summary": "South Korea's Justice Ministry announced a plan on 30 December to let foreign science and engineering graduates of Korean universities move from a D-2 study visa to an E-7 work visa for skilled technical jobs in sectors short of workers. Seoul Economic Daily reports that applicants would need at least a bachelor's degree, a B average and level 4 of Korea's integration programme (KIIP), with a target start in the first half of 2027. The D-10 job-seeker stay would also depend on Korean ability: up to three years with TOPIK level 4, two years without. These are plans, not final rules.",
+   "tip": "If you are studying in Korea or applying for 2027, protect your grades and start working towards TOPIK level 4 now, because your Korean could decide how long you can stay after graduation.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/society/2026/12/30/korea-to-open-skilled-worker-visa-path-for-foreign-graduates"
+  },
+  {
+   "id": "ca-manitoba-workforce-permit-3000-dec26",
+   "date": "2026-12-30",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "3,000 slots only",
+   "headline": "Manitoba gets new open work permit policy for 3,000 nominee candidates",
+   "summary": "Canada is starting a new policy on 31 December that offers Manitoba-only open work permits to workers waiting in the province's nominee pool. You must live and work in Manitoba, have had an active Expression of Interest on 1 September 2026, and hold a permit that expired or expires between 1 September and 31 December 2026. You also need either a Manitoba diploma or degree earned since 2020 or 12 months of Manitoba work since July 2025. It closes after 3,000 applications or on 31 December 2028, and people who got permits under earlier Manitoba policies are excluded.",
+   "tip": "Check your inbox and spam folder for an email from the Manitoba nominee programme, because you must attach a copy of it to your IRCC application.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/breaking-manitoba-unveils-plan-for-up-to-3000-work-permits-for-provincial-nominee-candidates-1284042.html"
+  },
+  {
+   "id": "jp-pr-japanese-b1-apr27-dec26",
+   "date": "2026-12-30",
+   "country": "JP",
+   "topic": "Rule change",
+   "kicker": "Learn the language",
+   "headline": "Japan permanent residence will require B1 Japanese for applications from April",
+   "summary": "Nigerians living in Japan face a tougher permanent residence test, Legit.ng reported on 30 December. Under guidelines revised in October 2026, applications filed from 1 April 2027 will generally need Japanese at B1 level, and officials will also check that you understand Japan's rules and systems. Exemptions include some highly skilled professionals and their families, and people with six or more years of Japanese primary or secondary schooling.",
+   "tip": "If you already meet the current permanent residence conditions, ask an immigration lawyer whether you can file a complete application by 31 March 2027.",
+   "source": "Legit.ng",
+   "url": "https://www.legit.ng/world/1749327-japan-introduces-language-requirement-consideration-foreigners-seeking-permanent-residence/"
+  },
   {
    "id": "ie-permit-pay-rise-postponed-jan27-dec26",
    "date": "2026-12-29",
@@ -411,18 +447,6 @@
    "url": "https://rte.ie/news/2026/1215/1602953-citizenship-legislation"
   },
   {
-   "id": "uk-mps-quiz-refusals-dec26",
-   "date": "2026-12-15",
-   "country": "UK",
-   "topic": "Visa denial",
-   "kicker": "MPs vex",
-   "headline": "MPs demand Home Office explain 'trivia' student visa refusals",
-   "summary": "The chair of the Commons Education Committee, Helen Hayes, wrote to Home Secretary Shabana Mahmood on 15 December asking for evidence that UKVI interview questions really test whether students are genuine. The letter cites reported refusals for not knowing a university's founding year or vice-chancellor's name, and asks for a reply by 4 January. It also presses for details on 'higher-risk' countries and which universities will qualify for the two-year Graduate visa.",
-   "tip": "Until the rules are clarified, prepare for your credibility interview by learning basic facts about your university, your course modules and why you chose the UK over other countries.",
-   "source": "The PIE News",
-   "url": "https://thepienews.com/education-committee-chair-grills-home-secretary-over-spurious-visa-refusals/"
-  },
-  {
    "id": "ca-french-draw-424-dec26",
    "date": "2026-12-16",
    "country": "CA",
@@ -435,18 +459,6 @@
    "url": "https://www.cicnews.com/2026/12/ircc-invites-3000-french-speakers-to-apply-for-permanent-residence-1283586.html"
   },
   {
-   "id": "jp-ssw-hospital-catering-apr27-dec26",
-   "date": "2026-12-15",
-   "country": "JP",
-   "topic": "Rule change",
-   "kicker": "Kitchen jobs",
-   "headline": "Japan to admit new foreign workers for hospital and care-home catering from April",
-   "summary": "Japan's Cabinet changed the operating rules for the Specified Skilled Worker and new Training and Employment statuses on 15 December. Catering work at hospitals and welfare facilities moves from the restaurant sector to the food and beverage manufacturing sector, and new foreign workers can be taken on in that role from 1 April 2027. The Immigration Services Agency issued the notice the same day.",
-   "tip": "If you are aiming for a Japanese work visa in food service, check which sector skills test your target job falls under before you book an exam.",
-   "source": "Legit.ng",
-   "url": "https://legit.ng/world/1747013-japan-reopens-work-visa-applications-foreigners-1-occupation-april-2027"
-  },
-  {
    "id": "ie-study-refusals-44pc-dec26",
    "date": "2026-12-15",
    "country": "IE",
@@ -457,18 +469,6 @@
    "tip": "If you are applying to study in Ireland, apply as early as AVATS allows (up to three months before travel), check every document for gaps or mismatches, and clearly explain why your course and Ireland fit your career plan and how your funds are sourced.",
    "source": "RTÉ",
    "url": "https://rte.ie/news/primetime/2026/1215/1602910-universities-warn-of-24m-hit-as-student-visa-refusal-rates-rise"
-  },
-  {
-   "id": "uk-hidden-caseworker-guidance-dec26",
-   "date": "2026-12-14",
-   "country": "UK",
-   "topic": "Visa denial",
-   "kicker": "Secret rules",
-   "headline": "Home Office changed student visa checks but won't tell universities how",
-   "summary": "A Financial Times freedom of information request, reported by The PIE News, found the Home Office gave caseworkers new instructions for assessing study visas in the second half of 2025, around the time refusals began to climb. It refused to release the details, saying they could help people get round its checks. A senior UKVI official has also said January (winter) intake applications are generally treated as higher risk than September ones.",
-   "tip": "If you are applying for a January UK intake, expect closer checks: make sure your funds, study history and reasons for the course are consistent across your CAS, bank statements and any credibility interview.",
-   "source": "The PIE News / Financial Times",
-   "url": "https://thepienews.com/ft-probe-finds-uk-home-office-has-changed-visa-criteria-but-wont-tell-unis-the-details/"
   },
   {
    "id": "uk-graduate-visa-2yr-deadline-dec26",
