@@ -1,6 +1,55 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "stories": [
+  {
+   "id": "uk-settlement-english-b2-mar27-jan27",
+   "date": "2027-01-01",
+   "country": "UK",
+   "topic": "Rule change",
+   "kicker": "English go hard",
+   "headline": "UK settlement English test rises to B2 from 26 March",
+   "lead": true,
+   "summary": "People applying to settle in the UK on or after 26 March 2027 will generally need B2 English in speaking and listening, up from B1, under the Immigration Rules. The level depends on the date you apply, so an eligible application made before then still uses B1. Applicants under 18 or aged 65 and over are exempt, as are some people with a medical condition. Separately, most Skilled Workers need 10 years in the UK before they can settle from 27 January.",
+   "tip": "If you already qualify for indefinite leave to remain, check your dates and apply before 26 March; if not, book B2 preparation early.",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-koll"
+  },
+  {
+   "id": "uk-salary-list-closed-jan27",
+   "date": "2027-01-01",
+   "country": "UK",
+   "topic": "Rule change",
+   "kicker": "Discount don finish",
+   "headline": "UK closes Immigration Salary List; shortage jobs get no pay discount",
+   "summary": "New Home Office guidance published on 1 January confirms that the Immigration Salary List is closed for sponsorship certificates assigned after 31 December 2026. Medium-skilled jobs now need to be on the revised Temporary Shortage List, which brings no lower salary rule and no cheaper visa fee. If a job had left the list before your certificate was assigned, you cannot apply unless you qualify another way. Most workers in medium-skilled roles also cannot bring a partner or children.",
+   "tip": "Ask your employer for the occupation code and the date your certificate was assigned, then check both against the current list before you pay any fee.",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/government/publications/skilled-worker-visa-caseworker-guidance/skilled-worker-caseworker-guidance-accessible"
+  },
+  {
+   "id": "ca-rural-program-opens-jan27",
+   "date": "2027-01-01",
+   "country": "CA",
+   "topic": "Rule change",
+   "kicker": "Village road open",
+   "headline": "Canada opens permanent rural immigration programme in 14 communities",
+   "summary": "Canada's Rural Community Immigration Program replaced the old pilot on 1 January 2027, with 5,500 permanent residence places planned for this year. You need a full-time job offer from an approved employer in one of 14 communities, a community recommendation, a year of related work experience and language scores of CLB 4 to 6. Recommendations under the new programme last up to a year, compared with six months in the pilot. CIC News reports that only Brandon, Manitoba has confirmed an intake date so far: 1 February.",
+   "tip": "Look for jobs through the participating communities' own websites, and check that the employer is on the community's approved list before you share documents.",
+   "source": "CIC News",
+   "url": "https://www.cicnews.com/2027/01/canada-opens-permanent-rural-immigration-program-0184053.html"
+  },
+  {
+   "id": "kr-regional-visa-full-program-jan27",
+   "date": "2027-01-01",
+   "country": "KR",
+   "topic": "Rule change",
+   "kicker": "Outside Seoul",
+   "headline": "South Korea makes regional visa a full programme, with about 3,000 places",
+   "summary": "South Korea's regional visa moved from a trial to a full two-year programme on 1 January 2027. Local governments survey the workers their industries need and recommend people for D-2 student or E-7 skilled work visas, and the Justice Ministry makes the final check. Places are limited to about 3,000 in total, and foreigners already in Korea, such as students moving into work, get priority. Spouses of E-7 holders may be able to work in the same region.",
+   "tip": "If you are studying in Korea, ask your university and provincial government whether your region is taking part, or call the 1345 immigration helpline.",
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/southkorea/society/20261231/new-policies-for-2027"
+  },
   {
    "id": "uk-graduate-visa-18-months-now-jan27",
    "date": "2027-01-01",
@@ -8,7 +57,6 @@
    "topic": "Rule change",
    "kicker": "E don cut",
    "headline": "UK Graduate visa now lasts 18 months, not two years",
-   "lead": true,
    "summary": "The shorter UK Graduate visa is now in force. Bachelor's and master's graduates who apply from 1 January 2027 get 18 months to stay and work, while anyone who applied by 31 December 2026 still gets two years and PhD graduates keep three. The fee is £937 plus a health surcharge of £1,035 a year, which Legit.ng works out at £2,489.50 in total for 18 months.",
    "tip": "Apply from inside the UK before your Student visa expires, and start looking for an employer that can sponsor you early, because the Graduate visa cannot be extended.",
    "source": "GOV.UK",
@@ -352,18 +400,6 @@
    "url": "https://www.cicnews.com/2026/12/ontario-reaches-its-2026-oinp-allocation-issues-14119-nominations-1283875.html"
   },
   {
-   "id": "nl-student-funds-work-pay-2027-dec26",
-   "date": "2026-12-16",
-   "country": "EU",
-   "topic": "Rule change",
-   "kicker": "Holland money don rise",
-   "headline": "Netherlands sets 2027 student funds at €1,167.64 a month, raises work pay floors",
-   "summary": "The Dutch immigration service has published its 2027 amounts, which apply from 1 January. University students must show €1,167.64 for each month of study. Highly skilled migrants need gross monthly pay of €6,168 if aged 30 or over, €4,523 if younger, or €3,241 on the reduced rate that recent graduates can use, all without holiday pay. Application fees also go up by 3.6%.",
-   "tip": "Ask your university or employer whether your application will reach the IND before or after 1 January, because the amounts in force on the application date are the ones that count.",
-   "source": "IND (Dutch immigration service)",
-   "url": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known"
-  },
-  {
    "id": "fr-anef-login-code-jan27-dec26",
    "date": "2026-12-14",
    "country": "FR",
@@ -386,18 +422,6 @@
    "tip": "If you work in one of these sectors in Saskatchewan, ask your employer now to prepare a draft in the OASIS portal, because you get only 10 days to validate it after conditional approval.",
    "source": "CIC News",
    "url": "https://www.cicnews.com/2026/12/saskatchewan-immigration-sets-dates-for-first-capped-sector-intake-of-2027-1283849.html"
-  },
-  {
-   "id": "dk-work-permit-pay-2027-dec26",
-   "date": "2026-12-14",
-   "country": "EU",
-   "topic": "Rule change",
-   "kicker": "Denmark pay bar",
-   "headline": "Denmark raises work permit salary floor to DKK 571,000 from 1 January",
-   "summary": "Denmark's Pay Limit Scheme will require a yearly salary of DKK 571,000 in 2027, up from DKK 552,000, while the Supplementary Pay Limit rises to DKK 462,000 from DKK 446,000. Application fees fall slightly, to DKK 6,395 for the worker and DKK 2,805 for each family member. A new scheme with a lower DKK 333,000 floor also starts, but it is open only to selected nationalities, and the published list of 16 countries does not include Nigeria.",
-   "tip": "If you have a Danish job offer, check that the contract salary meets the 2027 figure and confirm the amounts on nyidanmark.dk before you pay the fee.",
-   "source": "KPMG Denmark",
-   "url": "https://kpmg.com/dk/en/insights/mobility/danish-immigration-updates-requirements-updates-2027.html"
   },
   {
    "id": "ng-ecowas-id-card-travel-jan27-dec26",
@@ -436,18 +460,6 @@
    "url": "https://thepienews.com/south-korea-may-bar-students-with-limited-korean-from-part-time-work/"
   },
   {
-   "id": "uk-student-parent-funds-reminder-dec26",
-   "date": "2026-12-16",
-   "country": "UK",
-   "topic": "Students",
-   "kicker": "Papa's money",
-   "headline": "UK tells Nigerian students: using parents' money needs proof and written consent",
-   "summary": "The UK in Nigeria reminded student visa applicants on 16 December that anyone relying on a parent's or guardian's money must prove the relationship and provide written consent to use it. Living costs now stand at £1,570 a month in London or £1,203 elsewhere for up to nine months, on top of the first year's tuition on the CAS. The money must be held for 28 days in a row, ending no more than 31 days before you apply.",
-   "tip": "Before you apply, put your birth certificate or guardianship papers, a signed consent letter and the 28-day bank statement in one folder.",
-   "source": "BusinessDay",
-   "url": "https://businessday.ng/news-2/article/uk-outlines-financial-requirements-for-nigerians-seeking-student-visas/"
-  },
-  {
    "id": "fi-student-permit-rules-2027-dec26",
    "date": "2026-12-16",
    "country": "EU",
@@ -458,18 +470,6 @@
    "tip": "If you plan to study in Finland with your family, budget for at least your first year there alone, and keep the English test result your university accepted plus its written confirmation, because you will need both for a permit applied for from October 2027.",
    "source": "The PIE News",
    "url": "https://thepienews.com/finland-to-tie-student-residence-permits-to-language-proficiency/"
-  },
-  {
-   "id": "ca-researchers-draw-500-dec26",
-   "date": "2026-12-17",
-   "country": "CA",
-   "topic": "Rule change",
-   "kicker": "Researchers, una turn!",
-   "headline": "Canada holds first Express Entry draw for researchers, 500 invited at CRS 518",
-   "summary": "IRCC held its first-ever Express Entry round for the Researchers with Canadian Work Experience category on 17 December 2026, inviting 500 candidates to apply for permanent residence. The lowest score invited was 518, and only profiles created before 6 October 2026 at 4:31:49 p.m. UTC qualified. Post-secondary teaching and research assistants (NOC 41201) were taken out of this category in November, so they no longer count.",
-   "tip": "If you work in research in Canada, check that your job code is still on the researchers list and keep your Express Entry profile updated, because category draws like this can invite people well below the general cut-off.",
-   "source": "CIC News",
-   "url": "https://www.cicnews.com/2026/12/canada-invites-500-researchers-to-apply-for-permanent-residence-under-new-express-entry-category-1283659.html"
   },
   {
    "id": "jp-mext-teacher-training-jan27-dec26",
